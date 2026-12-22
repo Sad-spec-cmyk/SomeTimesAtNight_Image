@@ -22,21 +22,24 @@
   },
   "discord": {
     "announcements": {
-      "status": "not_sent",
-      "reason": "approved dynamic webhook invocation not verified"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1509152126440575046/1584786680077094935",
+      "verified_at": "2026-12-22T04:16:29Z"
     },
     "submissions": {
-      "status": "not_sent",
-      "reason": "approved dynamic webhook invocation not verified"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1509153316356096181/1584786680068706448",
+      "verified_at": "2026-12-22T04:16:29Z"
     },
     "winners": {
-      "status": "not_sent",
-      "reason": "approved dynamic webhook invocation not verified"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1509153468911194252/1584786679787687969",
+      "verified_at": "2026-12-22T04:16:29Z"
     }
   },
   "errors": [
     "cover.png not present in GitHub; owner explicitly authorized publication of this test",
-    "Discord webhook sender not currently verified; no post claimed sent",
     "Separate official website not confirmed"
-  ]
+  ],
+  "discord_deploy": "6b29f961149c01239e286f29"
 }
