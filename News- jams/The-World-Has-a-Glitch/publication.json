@@ -1,0 +1,42 @@
+{
+  "title": "The World Has a Glitch",
+  "url": "https://itch.io/jam/the-world-has-a-glitch",
+  "published_at": "2026-12-22T04:08:12Z",
+  "publication_time_basis": "verified live page by this timestamp",
+  "scheduled_publication_date": "2026-12-22",
+  "itch_status": "published",
+  "itch_jam_id": 423562,
+  "material_commit_sha": "5492816a550c6ec88953387f6f5f1f3f201941d9",
+  "schedule": {
+    "start": "2026-12-24T08:00:00-05:00",
+    "submission_deadline": "2026-12-27T08:00:00-05:00",
+    "voting_end": "2026-12-29T08:00:00-05:00",
+    "public_timezone": "America/New_York"
+  },
+  "design": {
+    "discord_banner": "verified in description",
+    "sections": 27,
+    "social_icons": 9,
+    "css": "verified",
+    "cover": "missing; owner authorized early test publication as exception"
+  },
+  "discord": {
+    "announcements": {
+      "status": "not_sent",
+      "reason": "approved dynamic webhook invocation not verified"
+    },
+    "submissions": {
+      "status": "not_sent",
+      "reason": "approved dynamic webhook invocation not verified"
+    },
+    "winners": {
+      "status": "not_sent",
+      "reason": "approved dynamic webhook invocation not verified"
+    }
+  },
+  "errors": [
+    "cover.png not present in GitHub; owner explicitly authorized publication of this test",
+    "Discord webhook sender not currently verified; no post claimed sent",
+    "Separate official website not confirmed"
+  ]
+}
