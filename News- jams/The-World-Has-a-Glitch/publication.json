@@ -48,8 +48,14 @@
     },
     "theme": {
       "status": "sent",
-      "url": "https://discord.com/channels/1495470417887101042/1495470958595801161/1585395760189407253",
-      "verified_at": "2026-12-23T20:36:45Z"
+      "url": "https://discord.com/channels/1495470417887101042/1509152672023052318/1585397155299070115",
+      "verified_at": "2026-12-23T20:42:17Z",
+      "owner_requested_resend": true,
+      "previous_delivery": {
+        "status": "sent",
+        "url": "https://discord.com/channels/1495470417887101042/1495470958595801161/1585395760189407253",
+        "verified_at": "2026-12-23T20:36:45Z"
+      }
     }
   },
   "errors": [
@@ -57,5 +63,5 @@
     "Separate official website not confirmed"
   ],
   "discord_deploy": "6b29f961149c01239e286f29",
-  "discord_details_deploy": "6b2c308fa1b4b72a1c7776ab"
+  "discord_details_deploy": "6b2c31ee1b243240269c3c23"
 }
