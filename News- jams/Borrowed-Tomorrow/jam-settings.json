@@ -1,0 +1,36 @@
+{
+  "title": "Borrowed Tomorrow",
+  "slug": "borrowed-tomorrow",
+  "summary": "Spend something now. Face its cost later.",
+  "theme": "Borrowed Tomorrow — spend something now that must be repaid later.",
+  "main_challenge": "Build at least one player interaction with an immediate benefit and a meaningful, visible deferred cost.",
+  "publication": "2026-12-24T08:00:00-05:00",
+  "start": "2026-12-26T08:00:00-05:00",
+  "end": "2026-12-29T08:00:00-05:00",
+  "submission_deadline": "2026-12-29T08:00:00-05:00",
+  "voting_start": "2026-12-29T08:00:00-05:00",
+  "voting_end": "2026-12-31T08:00:00-05:00",
+  "timezone": "America/New_York",
+  "ranked": true,
+  "voters": "Anyone",
+  "criteria": [
+    "Theme integration",
+    "Originality",
+    "Gameplay",
+    "Presentation",
+    "Audio"
+  ],
+  "prizes": "None announced",
+  "discord": "https://discord.gg/P8ywVVvC3e",
+  "submission_rules": {
+    "judged_build": "Free to access during voting",
+    "engines": "Any legitimate engine",
+    "teams": "Solo or teams of any size",
+    "ai": "Allowed with disclosure and appropriate rights",
+    "preexisting": "Reusable frameworks and properly licensed assets allowed; central gameplay substantially developed during jam",
+    "late": "Not guaranteed",
+    "updates": "Preserve judged build; contact organizer before critical changes"
+  },
+  "community": "Enabled",
+  "visibility": "Published"
+}

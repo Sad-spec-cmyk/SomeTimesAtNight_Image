@@ -1,0 +1,14 @@
+BORROWED TOMORROW — SETSAN Game Jam
+
+Spend something now. Face its cost later.
+
+Theme: Borrowed Tomorrow. Create an interaction where a benefit today produces a meaningful cost the player must handle later. Make that debt visible, give the player a choice, and build a small complete experience around the trade-off.
+
+Development begins: December 26, 2026 at 8:00 AM EST
+Submissions close and voting begins: December 29, 2026 at 8:00 AM EST
+Voting closes: December 31, 2026 at 8:00 AM EST
+
+Solo developers and teams are welcome. Use any legitimate engine. This is a ranked community jam; anyone with an itch.io account can vote. No prizes are announced.
+
+Join the jam: {{jam_url}}
+Join the Discord community: https://discord.gg/P8ywVVvC3e

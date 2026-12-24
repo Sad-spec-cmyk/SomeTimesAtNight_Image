@@ -1,0 +1,80 @@
+{
+  "title": "Borrowed Tomorrow",
+  "slug": "borrowed-tomorrow",
+  "status": "READY",
+  "prepared_at": "2026-12-24T14:28:11.762Z",
+  "scheduled_publication_date": "2026-12-24",
+  "public_timezone": "America/New_York",
+  "language": "en",
+  "description": {
+    "words": 3177,
+    "numbered_sections": 32,
+    "game_ideas": 15,
+    "faq": 20,
+    "social_icons": 9
+  },
+  "artwork": {
+    "method": "Original authored vector illustration exported as PNG; visually verified",
+    "cover": "1260x1000",
+    "banner": "2304x768",
+    "reason": "ImageGen unavailable (usage limit); original vector artwork used."
+  },
+  "files": [
+    {
+      "name": "jam-settings.json",
+      "bytes": 1390,
+      "sha256": "64ba1a8bf1faed465b4c01720d57ac77ccffe3cc91f0a1544904888c375eb070",
+      "git_blob_sha": "79521cfafdbe9b9679753c41fa08140533e8608b"
+    },
+    {
+      "name": "theme.json",
+      "bytes": 154,
+      "sha256": "aac0f0931021f68d09fc6219dd4c1d2e0daa50b8728d2adbba90249250325ce3",
+      "git_blob_sha": "7dd1d4ebe9b7ac7fe2056e563817ec19dcaca4a4"
+    },
+    {
+      "name": "style.css",
+      "bytes": 2529,
+      "sha256": "3e2253ae725066d8d49886efb7bf6099fa8b3759ded7c51f9c03a642c5119624",
+      "git_blob_sha": "02b51cc5816cb253820e5dc8963c9379e19470a2"
+    },
+    {
+      "name": "discord-announcement.txt",
+      "bytes": 741,
+      "sha256": "2a93ec9e19abbc6d5e9fe835a74cbee2deb359f9b970fd85f438c74e9d7179ec",
+      "git_blob_sha": "41047e9957fda142afbe993970fd6f31da28788e"
+    },
+    {
+      "name": "jam-info.md",
+      "bytes": 1881,
+      "sha256": "add3d954fe3e9d9e940f1ed259e281079a1094bb4d5e5d787d6678c8bbcc8c0a",
+      "git_blob_sha": "63bfcda597bfb1b39699906d6bd7f5c76ce5427a"
+    },
+    {
+      "name": "description.html",
+      "bytes": 27091,
+      "sha256": "39769ad05265c07c21c0d7ebc3db0314d975d0ea4b4f058c2f5c4a18ab78a63a",
+      "git_blob_sha": "2157305138b6ddac1d88dc26248ac5c07dc2a465"
+    },
+    {
+      "name": "cover.png",
+      "bytes": 393033,
+      "sha256": "409d17b860d21f312648ed6bb0de01ce9934fd808ca29d5ea75f462a7a6b6fbe",
+      "git_blob_sha": "25cb0ec349029c0348644d936a7219cacb1f7b5a",
+      "dimensions": [
+        1260,
+        1000
+      ]
+    },
+    {
+      "name": "discord-banner.png",
+      "bytes": 89088,
+      "sha256": "56775156b576bf3b55b227d8bf96cb6c2ae3fda92b2d52eb9ebb0f89cd8edc10",
+      "git_blob_sha": "5224ce3588baf93a63063f2cf9c0106bb2ad4083",
+      "dimensions": [
+        2304,
+        768
+      ]
+    }
+  ]
+}
