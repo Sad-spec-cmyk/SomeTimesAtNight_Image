@@ -6,7 +6,7 @@
   "scheduled_publication_date": "2026-12-24",
   "itch_status": "published",
   "itch_jam_id": 423636,
-  "material_commit_sha": "19993e40150780ae337ca6a56e2756a9ff75b5b7",
+  "material_commit_sha": "001ec127a8f62f9b877e4b9a7deda25c93303d2e",
   "schedule": {
     "start": "2026-12-26T08:00:00-05:00",
     "submission_deadline": "2026-12-29T08:00:00-05:00",
@@ -18,7 +18,7 @@
     "discord_banner": "replacement owner-style 2304x768 banner verified live as first image; correct clickable invite and pinned cache-independent URL",
     "sections": 32,
     "social_icons": 9,
-    "css": "verified live unique stylesheet and theme",
+    "css": "verified live redesigned arcade-poster CSS and theme: deep plum, warm cream headings, violet/rose cards, schedule, FAQ and responsive social tiles",
     "cover": "replacement owner-style cover 1260x1000 uploaded and visually verified via new OG image",
     "cover_url": "https://img.itch.zone/aW1nLzM0NzI1MjgzLnBuZw==/original/hHhmqf.png",
     "artwork": "Original vector illustration based on owner's existing Jam-folder visual references, rendered PNG; verified full sizes and thumbnail previews.",
@@ -100,5 +100,32 @@
     "discord": "Existing four receipts unchanged; source raw/main image now replaced; Discord caches may still show old image, no safe existing-message edit route; no reposts.",
     "content_preservation": "Only updated cover and banner reference on live jam; 32 headings, 9 social icons, dates, CSS, Public voting and criteria preserved."
   },
-  "previous_material_commit_sha": "dbac7e64ed7c4ee729ea459c23153f709e3dde67"
+  "previous_material_commit_sha": "dbac7e64ed7c4ee729ea459c23153f709e3dde67",
+  "theme_revision": {
+    "requested_by_owner": true,
+    "style": "Dark plum arcade-poster theme with gold/cream title, violet and rose section cards, rounded banner, readable timetable and FAQ tiles, responsive social-icon tiles",
+    "source_commit_sha": "001ec127a8f62f9b877e4b9a7deda25c93303d2e",
+    "previous_material_commit_sha": "19993e40150780ae337ca6a56e2756a9ff75b5b7",
+    "verified_at": "2026-12-24T14:53:27.652Z",
+    "verification": {
+      "live_css_persisted": true,
+      "exact_body_text_match_before_after": true,
+      "exact_link_list_match_before_after": true,
+      "numbered_sections": 32,
+      "faq_items": 20,
+      "schedule_rows": 4,
+      "social_icons": 9,
+      "banner_loaded": true,
+      "desktop_horizontal_overflow": false,
+      "visual_inspection": "top hero, schedule, FAQ confirmed",
+      "mobile": "responsive CSS rules validated; real narrow viewport unavailable"
+    },
+    "no_changes_to": [
+      "description.html",
+      "jam dates",
+      "ranked/public voting",
+      "cover and banner",
+      "Discord posts and receipts"
+    ]
+  }
 }
