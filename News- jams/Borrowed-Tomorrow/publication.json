@@ -6,7 +6,7 @@
   "scheduled_publication_date": "2026-12-24",
   "itch_status": "published",
   "itch_jam_id": 423636,
-  "material_commit_sha": "dbac7e64ed7c4ee729ea459c23153f709e3dde67",
+  "material_commit_sha": "19993e40150780ae337ca6a56e2756a9ff75b5b7",
   "schedule": {
     "start": "2026-12-26T08:00:00-05:00",
     "submission_deadline": "2026-12-29T08:00:00-05:00",
@@ -15,15 +15,16 @@
     "public_timezone": "America/New_York"
   },
   "design": {
-    "discord_banner": "verified first clickable image in public description, 2304x768, correct Discord invite",
+    "discord_banner": "replacement owner-style 2304x768 banner verified live as first image; correct clickable invite and pinned cache-independent URL",
     "sections": 32,
     "social_icons": 9,
     "css": "verified live unique stylesheet and theme",
-    "cover": "uploaded 1260x1000 and verified page OG image",
-    "cover_url": "https://img.itch.zone/aW1nLzM0NzI0MTMxLnBuZw==/original/5fkjLW.png",
-    "artwork": "original vector design rendered PNG",
+    "cover": "replacement owner-style cover 1260x1000 uploaded and visually verified via new OG image",
+    "cover_url": "https://img.itch.zone/aW1nLzM0NzI1MjgzLnBuZw==/original/hHhmqf.png",
+    "artwork": "Original vector illustration based on owner's existing Jam-folder visual references, rendered PNG; verified full sizes and thumbnail previews.",
     "desktop": "visually verified",
-    "mobile": "responsive stylesheet verified; actual narrow viewport unavailable"
+    "mobile": "responsive stylesheet verified; actual narrow viewport unavailable",
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/19993e40150780ae337ca6a56e2756a9ff75b5b7/News-%20jams/Borrowed-Tomorrow/discord-banner.png"
   },
   "voting": {
     "ranked": true,
@@ -87,5 +88,17 @@
     "first_request_id": "ef19c976",
     "theme_retry_request_id": "599164c9",
     "retry_confirmed_previous_three_already_sent": true
-  }
+  },
+  "visual_revision": {
+    "requested_by_owner": true,
+    "verified_at": "2026-12-24T14:47:03Z",
+    "artwork_commit_sha": "19993e40150780ae337ca6a56e2756a9ff75b5b7",
+    "previous_cover_url": "https://img.itch.zone/aW1nLzM0NzI0MTMxLnBuZw==/original/5fkjLW.png",
+    "previous_banner_blob_sha": "5224ce3588baf93a63063f2cf9c0106bb2ad4083",
+    "new_cover_blob_sha": "85c899b5d912b1f0cb6dd394d75f42858a1648ed",
+    "new_banner_blob_sha": "d3585992c18637f3ce945934898bef0b367f3ce5",
+    "discord": "Existing four receipts unchanged; source raw/main image now replaced; Discord caches may still show old image, no safe existing-message edit route; no reposts.",
+    "content_preservation": "Only updated cover and banner reference on live jam; 32 headings, 9 social icons, dates, CSS, Public voting and criteria preserved."
+  },
+  "previous_material_commit_sha": "dbac7e64ed7c4ee729ea459c23153f709e3dde67"
 }
