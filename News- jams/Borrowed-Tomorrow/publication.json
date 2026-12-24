@@ -1,0 +1,68 @@
+{
+  "title": "Borrowed Tomorrow",
+  "url": "https://itch.io/jam/borrowed-tomorrow",
+  "published_at": "2026-12-24T14:35:43Z",
+  "publication_time_basis": "verified live page by this timestamp",
+  "scheduled_publication_date": "2026-12-24",
+  "itch_status": "published",
+  "itch_jam_id": 423636,
+  "material_commit_sha": "46148cebc0a2d0c3f1dd5caca0417c27d1030680",
+  "schedule": {
+    "start": "2026-12-26T08:00:00-05:00",
+    "submission_deadline": "2026-12-29T08:00:00-05:00",
+    "voting_start": "2026-12-29T08:00:00-05:00",
+    "voting_end": "2026-12-31T08:00:00-05:00",
+    "public_timezone": "America/New_York"
+  },
+  "design": {
+    "discord_banner": "verified first clickable image in public description, 2304x768, correct Discord invite",
+    "sections": 32,
+    "social_icons": 9,
+    "css": "verified live unique stylesheet and theme",
+    "cover": "uploaded 1260x1000 and verified page OG image",
+    "cover_url": "https://img.itch.zone/aW1nLzM0NzI0MTMxLnBuZw==/original/5fkjLW.png",
+    "artwork": "original vector design rendered PNG",
+    "desktop": "visually verified",
+    "mobile": "responsive stylesheet verified; actual narrow viewport unavailable"
+  },
+  "voting": {
+    "ranked": true,
+    "voters": "Anyone",
+    "criteria": [
+      "Theme integration",
+      "Originality",
+      "Gameplay",
+      "Presentation",
+      "Audio"
+    ]
+  },
+  "discord": {
+    "announcements": {
+      "status": "pending"
+    },
+    "calendar": {
+      "status": "pending"
+    },
+    "rules": {
+      "status": "pending"
+    },
+    "theme": {
+      "status": "pending"
+    },
+    "submissions": {
+      "status": "not_applicable",
+      "reason": "only actual submitted games"
+    },
+    "winners": {
+      "status": "not_applicable",
+      "reason": "only finalized results after voting"
+    }
+  },
+  "errors": [
+    "Scheduled publication delayed because original package absent; owner authorized full manual fallback.",
+    "ImageGen quota reached; original vector artwork successfully used in its place.",
+    "Separate official website not confirmed; nine verified icons used.",
+    "Mobile viewport emulation unavailable; CSS responsive rules and desktop checked."
+  ],
+  "discord_details_deploy": "6b2c31ee1b243240269c3c23"
+}
