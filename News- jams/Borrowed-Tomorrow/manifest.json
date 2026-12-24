@@ -52,9 +52,9 @@
     },
     {
       "name": "description.html",
-      "bytes": 27091,
-      "sha256": "39769ad05265c07c21c0d7ebc3db0314d975d0ea4b4f058c2f5c4a18ab78a63a",
-      "git_blob_sha": "2157305138b6ddac1d88dc26248ac5c07dc2a465"
+      "bytes": 27072,
+      "sha256": "31eef11f31aee88381773754cd306158b881248eda1cf3ad877fb89e89cdc408",
+      "git_blob_sha": "901bbb6ecd954dab4b3f36453f46a47b6bad1083"
     },
     {
       "name": "cover.png",
@@ -76,5 +76,7 @@
         768
       ]
     }
-  ]
+  ],
+  "revised_at": "2026-12-24T14:37:38.970Z",
+  "revision_reason": "Normalize Theme heading for existing Jam Bot exact section parser; all wording preserved."
 }
