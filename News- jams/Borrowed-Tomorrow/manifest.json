@@ -14,10 +14,22 @@
     "social_icons": 9
   },
   "artwork": {
-    "method": "Original authored vector illustration exported as PNG; visually verified",
+    "method": "Original vector illustration exported as PNG, matching owner reference Jam-folder style; no ImageGen.",
     "cover": "1260x1000",
     "banner": "2304x768",
-    "reason": "ImageGen unavailable (usage limit); original vector artwork used."
+    "reference_examples": [
+      "Jam/TinyDisasterJamDiscord.png",
+      "Jam/OneRoomManyWorlds.png",
+      "Jam/Contraband Jam.png",
+      "Jam/Don’t Look Away Jam.png",
+      "Jam/Last 3 Minutes Jam.png"
+    ],
+    "reason": "Owner requested replacement in established jam style.",
+    "verified_preview_sizes": [
+      "630x500 cover",
+      "315x250 cover",
+      "850x283 banner"
+    ]
   },
   "files": [
     {
@@ -58,9 +70,9 @@
     },
     {
       "name": "cover.png",
-      "bytes": 393033,
-      "sha256": "409d17b860d21f312648ed6bb0de01ce9934fd808ca29d5ea75f462a7a6b6fbe",
-      "git_blob_sha": "25cb0ec349029c0348644d936a7219cacb1f7b5a",
+      "git_blob_sha": "85c899b5d912b1f0cb6dd394d75f42858a1648ed",
+      "bytes": 347101,
+      "sha256": "09dd9399670628186dc561eef0d39d9b4dfbe9cfdbb24a58927259a37746f4ed",
       "dimensions": [
         1260,
         1000
@@ -68,15 +80,21 @@
     },
     {
       "name": "discord-banner.png",
-      "bytes": 89088,
-      "sha256": "56775156b576bf3b55b227d8bf96cb6c2ae3fda92b2d52eb9ebb0f89cd8edc10",
-      "git_blob_sha": "5224ce3588baf93a63063f2cf9c0106bb2ad4083",
+      "git_blob_sha": "d3585992c18637f3ce945934898bef0b367f3ce5",
+      "bytes": 359498,
+      "sha256": "9c6a765d101a117185b061cd8972c11c08c5d1ae24d9caae16f066033a00eb93",
       "dimensions": [
         2304,
         768
       ]
     }
   ],
-  "revised_at": "2026-12-24T14:37:38.970Z",
-  "revision_reason": "Normalize Theme heading for existing Jam Bot exact section parser; all wording preserved."
+  "revised_at": "2026-12-24T14:43:30.748Z",
+  "revision_reason": "Replace only cover and Discord banner in owner's established game jam graphic style",
+  "revision_history": [
+    {
+      "revised_at": "2026-12-24T14:37:38.970Z",
+      "reason": "Normalize Theme heading for existing Jam Bot exact section parser; all wording preserved."
+    }
+  ]
 }
