@@ -40,15 +40,15 @@
     },
     {
       "name": "theme.json",
-      "bytes": 154,
-      "sha256": "aac0f0931021f68d09fc6219dd4c1d2e0daa50b8728d2adbba90249250325ce3",
-      "git_blob_sha": "7dd1d4ebe9b7ac7fe2056e563817ec19dcaca4a4"
+      "bytes": 268,
+      "sha256": "f768686492ad20c4ffbceadc06df80beec99f259653f6f28f9b357a9bb8af08a",
+      "git_blob_sha": "e5cc7d18ce2f3d9493cda420823727d4f5ba86b2"
     },
     {
       "name": "style.css",
-      "bytes": 2529,
-      "sha256": "3e2253ae725066d8d49886efb7bf6099fa8b3759ded7c51f9c03a642c5119624",
-      "git_blob_sha": "02b51cc5816cb253820e5dc8963c9379e19470a2"
+      "bytes": 5858,
+      "sha256": "7e9310e62b7fb4e214cb749d95a308dffd62b71325fd4c99352327b8fbd3831a",
+      "git_blob_sha": "50848d2da256ece07144e78b637b23aaf2126d2d"
     },
     {
       "name": "discord-announcement.txt",
@@ -89,12 +89,16 @@
       ]
     }
   ],
-  "revised_at": "2026-12-24T14:43:30.748Z",
-  "revision_reason": "Replace only cover and Discord banner in owner's established game jam graphic style",
+  "revised_at": "2026-12-24T14:49:30.956Z",
+  "revision_reason": "Owner-requested jam page theme restyle: arcade-poster deep plum, warm cream headings, violet/rose cards, schedule, FAQ and responsive social icons. Text and artwork unchanged.",
   "revision_history": [
     {
       "revised_at": "2026-12-24T14:37:38.970Z",
       "reason": "Normalize Theme heading for existing Jam Bot exact section parser; all wording preserved."
+    },
+    {
+      "revised_at": "2026-12-24T14:43:30.748Z",
+      "reason": "Replace only cover and Discord banner in owner's established game jam graphic style"
     }
   ]
 }

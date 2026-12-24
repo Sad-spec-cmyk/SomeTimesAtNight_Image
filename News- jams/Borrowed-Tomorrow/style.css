@@ -1,22 +1,96 @@
-/* Borrowed Tomorrow • original SETSAN editorial ticket theme */
-#wrapper .custom-borrow{background:linear-gradient(160deg,#0c1421 0%,#152236 100%);color:#e9edf0;line-height:1.75;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:clamp(12px,3vw,32px);max-width:100%;box-sizing:border-box}
-#wrapper .custom-borrow h1{color:#ffc45a;font-weight:800;font-size:clamp(30px,5.5vw,56px);letter-spacing:-.045em;line-height:1.02;margin:28px 0 8px}
-#wrapper .custom-borrow-tagline{font-size:clamp(16px,2.4vw,23px);color:#77d9d2;font-weight:600;margin:0 0 24px}
-#wrapper .custom-borrow-panel{background:#162336;border:1px solid #30445a;border-top:3px solid #ffc45a;border-radius:4px;padding:18px 22px;margin:17px 0;overflow-wrap:anywhere;box-shadow:0 7px 22px #080f1850}
-#wrapper .custom-borrow-panel:nth-of-type(even){border-top-color:#77d9d2}
-#wrapper .custom-borrow-panel h2{color:#ffc45a;font-size:clamp(18px,2.4vw,24px);font-weight:750;line-height:1.25;margin:0 0 12px}
-#wrapper .custom-borrow h3{color:#77d9d2;font-size:1.13em;margin-top:1.2em}
-#wrapper .custom-borrow-panel dt{color:#ffc45a;font-weight:700;margin:14px 0 3px}
-#wrapper .custom-borrow-panel dd{margin:0 0 10px 0}
-#wrapper .custom-borrow a{color:#ffc45a}
-#wrapper .custom-borrow a:focus-visible{outline:3px solid #77d9d2;outline-offset:3px}
-#wrapper .custom-borrow-discord{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 20px #0006}
-#wrapper .custom-borrow-social{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;padding:22px 4px 8px;border-top:1px dashed #ffc45a}
-#wrapper .custom-borrow-social a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;margin:2px}
-#wrapper .custom-borrow-social img{width:48px;height:48px;object-fit:contain;display:block;transition:transform .18s ease}
-#wrapper .custom-borrow-social a:hover img{transform:translateY(-3px)}
-#wrapper .custom-borrow table{width:100%;border-collapse:collapse;table-layout:auto}
-#wrapper .custom-borrow td,#wrapper .custom-borrow th{padding:9px;border-bottom:1px solid #30445a;text-align:left;overflow-wrap:anywhere}
-#wrapper .custom-borrow th{background:#223349;color:#ffc45a}
-@media(max-width:600px){#wrapper .custom-borrow{padding:12px}#wrapper .custom-borrow-panel{padding:13px 15px}#wrapper .custom-borrow-social{gap:8px}#wrapper .custom-borrow-social img{width:44px;height:44px}}
-@media(prefers-reduced-motion:reduce){#wrapper .custom-borrow-social img{transition:none}}
+/* Borrowed Tomorrow - SETSAN arcade-poster theme v2 */
+#wrapper .custom-borrow {
+  box-sizing:border-box; width:100%; max-width:100%;
+  color:#f4edf1; background:radial-gradient(ellipse at 50% 0%,#302048 0%,#181021 32%,#100c18 100%);
+  border:1px solid #50346c; border-radius:24px;
+  padding:clamp(12px,3vw,32px); line-height:1.75;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  overflow-wrap:anywhere;
+}
+#wrapper .custom-borrow > p:first-child {margin:0 0 24px}
+#wrapper .custom-borrow-discord {
+  display:block; width:100%; height:auto; border-radius:17px;
+  box-shadow:0 6px 0 #090611,0 0 18px #8e58e844; outline:1px solid #9a72e8;
+}
+#wrapper .custom-borrow > div:first-of-type {
+  position:relative; text-align:center; padding:24px 12px 26px; margin:0 0 24px;
+  border-bottom:3px solid #6f46ab; border-radius:16px;
+  background:linear-gradient(145deg,#261840,#191021);
+  box-shadow:0 5px 0 #0b0810;
+}
+#wrapper .custom-borrow h1 {
+  margin:0 auto 15px; color:#ffe7a7; font-size:clamp(29px,5.1vw,54px);
+  font-weight:900; line-height:1.05; letter-spacing:-.025em; text-transform:uppercase;
+  text-shadow:0 2px 0 #b9792c,0 5px 0 #6d4897,2px 7px 0 #090611;
+}
+#wrapper .custom-borrow-tagline {margin:9px auto 14px; color:#d5b9ff; font-size:clamp(17px,2.4vw,25px); font-weight:800; letter-spacing:-.01em}
+#wrapper .custom-borrow > div:first-of-type > p:last-child {color:#bfb0c9; margin:6px auto 0}
+#wrapper .custom-borrow-panel {
+  background:#1d152b; border:1px solid #4d3668; border-left:5px solid #a87af8;
+  border-radius:17px; padding:clamp(16px,2.6vw,27px); margin:0 0 20px;
+  box-shadow:0 5px 0 #0b0814; overflow-wrap:anywhere;
+}
+#wrapper .custom-borrow-panel:nth-of-type(3n) {border-left-color:#e98ac8}
+#wrapper .custom-borrow-panel:nth-of-type(3n+1) {border-left-color:#f6bf66}
+#wrapper .custom-borrow-panel h2 {
+  display:block; color:#ffe3a2; font-size:clamp(19px,2.7vw,27px);
+  font-weight:850; line-height:1.22; letter-spacing:-.01em;
+  margin:0 0 16px; padding:11px 15px; border-radius:10px;
+  background:#2e2043; border-bottom:2px solid #7353a6;
+}
+#wrapper .custom-borrow-panel:nth-of-type(3n) h2 {border-bottom-color:#b765a2}
+#wrapper .custom-borrow-panel:nth-of-type(3n+1) h2 {border-bottom-color:#b68a50}
+#wrapper .custom-borrow-panel p {margin:0 0 13px}
+#wrapper .custom-borrow-panel > :last-child {margin-bottom:0}
+#wrapper .custom-borrow-panel strong {color:#efc9ff; font-weight:750}
+#wrapper .custom-borrow h3 {color:#efd0ff; font-weight:800; margin:16px 0 8px}
+#wrapper .custom-borrow-panel ul,#wrapper .custom-borrow-panel ol {padding-left:1.55em; margin:13px 0}
+#wrapper .custom-borrow-panel ul li,#wrapper .custom-borrow-panel ol li {padding:3px 4px; margin:6px 0; line-height:1.6}
+#wrapper .custom-borrow-panel li::marker {color:#f4bd6f; font-weight:800}
+#wrapper .custom-borrow-panel ol {list-style-position:outside}
+#wrapper .custom-borrow-panel ol li {background:#281c38; border-radius:8px; padding:10px 12px; margin:8px 0 8px .1em; border-left:2px solid #7656ac}
+#wrapper .custom-borrow-panel dt {
+  display:block; color:#f5d399; font-weight:800; margin:13px 0 0; padding:12px 13px;
+  background:#2c1f3c; border:1px solid #604480; border-radius:10px 10px 0 0;
+}
+#wrapper .custom-borrow-panel dd {
+  margin:0 0 12px; padding:11px 13px 13px; color:#eee5ee;
+  background:#160f22; border:1px solid #604480; border-top:0; border-radius:0 0 10px 10px;
+}
+#wrapper .custom-borrow table {
+  width:100%; max-width:100%; border-collapse:separate; border-spacing:0;
+  table-layout:fixed; margin:13px 0 19px; border:1px solid #6c5097; border-radius:12px; overflow:hidden;
+}
+#wrapper .custom-borrow td,#wrapper .custom-borrow th {
+  padding:12px 15px; text-align:left; overflow-wrap:anywhere; vertical-align:top;
+  border-bottom:1px solid #543d70; line-height:1.5;
+}
+#wrapper .custom-borrow th {background:#513579; color:#fff1c8; font-weight:800}
+#wrapper .custom-borrow tbody tr:nth-child(odd) {background:#251936}
+#wrapper .custom-borrow tbody tr:nth-child(even) {background:#2c1c42}
+#wrapper .custom-borrow tbody tr td:last-child {color:#ffe1a0; font-weight:700}
+#wrapper .custom-borrow tbody tr:last-child td {border-bottom:0}
+#wrapper .custom-borrow a {color:#ffd27c; text-underline-offset:3px}
+#wrapper .custom-borrow a:focus-visible {outline:3px solid #d5abff; outline-offset:4px}
+#wrapper .custom-borrow-social {
+  display:flex; flex-wrap:wrap; justify-content:center; align-items:center;
+  gap:12px; margin-top:14px; padding:18px 8px; background:#140d20; border-radius:14px; border:1px solid #624587;
+}
+#wrapper .custom-borrow-social a {
+  display:inline-flex; align-items:center; justify-content:center; width:62px; height:62px;
+  margin:0; background:#291d3c; border:1px solid #624587; border-radius:13px; transition:transform .15s,background .15s;
+}
+#wrapper .custom-borrow-social img {width:44px !important;height:44px !important;object-fit:contain;display:block}
+#wrapper .custom-borrow-social a:hover {background:#422c59; transform:translateY(-3px)}
+@media(max-width:600px){
+  #wrapper .custom-borrow {padding:11px;border-radius:13px}
+  #wrapper .custom-borrow > div:first-of-type {padding:19px 9px;margin-bottom:19px}
+  #wrapper .custom-borrow-panel {border-left-width:4px;padding:12px 13px;border-radius:11px;margin-bottom:15px}
+  #wrapper .custom-borrow-panel h2 {padding:10px 10px;margin-bottom:13px;font-size:19px}
+  #wrapper .custom-borrow td,#wrapper .custom-borrow th {padding:9px 7px;font-size:14px}
+  #wrapper .custom-borrow-social {gap:8px;padding:12px 4px}
+  #wrapper .custom-borrow-social a {width:49px;height:49px;border-radius:9px}
+  #wrapper .custom-borrow-social img {width:36px !important;height:36px !important}
+  #wrapper .custom-borrow-discord {border-radius:8px}
+}
+@media(prefers-reduced-motion:reduce){#wrapper .custom-borrow-social a {transition:none;transform:none}}

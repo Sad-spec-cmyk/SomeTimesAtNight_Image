@@ -1,8 +1,10 @@
 {
-  "background": "#0c1421",
-  "content_background": "#162336",
-  "text": "#e9edf0",
-  "link": "#ffc45a",
-  "accent": "#77d9d2",
-  "font": "sans-serif"
+  "background": "#0e0a16",
+  "content_background": "#1c1429",
+  "text": "#f4edf1",
+  "link": "#ffd27c",
+  "accent": "#a87af8",
+  "secondary_accent": "#e98ac8",
+  "font": "sans-serif",
+  "style": "Arcade-poster deep plum, warm cream headings, violet and rose trim"
 }
