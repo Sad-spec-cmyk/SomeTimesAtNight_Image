@@ -55,12 +55,14 @@
       "verified_at": "2026-12-24T14:36:59Z"
     },
     "theme": {
-      "status": "pending",
+      "status": "sent",
       "first_attempt": {
         "status": "source-incomplete",
         "verified_at": "2026-12-24T14:36:59Z"
       },
-      "resolution": "Normalized existing public Theme heading without losing any content; retry through existing bot."
+      "resolution": "Normalized existing public Theme heading without losing any content; retry through existing bot.",
+      "url": "https://discord.com/channels/1495470417887101042/1509152672023052318/1585667987120062646",
+      "verified_at": "2026-12-24T14:38:29Z"
     },
     "submissions": {
       "status": "not_applicable",
@@ -79,5 +81,11 @@
     "First Theme delivery failed closed: exact section heading mismatch; corrected existing public Theme heading and source."
   ],
   "discord_details_deploy": "6b2c31ee1b243240269c3c23",
-  "original_material_commit_sha": "46148cebc0a2d0c3f1dd5caca0417c27d1030680"
+  "original_material_commit_sha": "46148cebc0a2d0c3f1dd5caca0417c27d1030680",
+  "discord_verification": {
+    "deployment": "6b2c31ee1b243240269c3c23",
+    "first_request_id": "ef19c976",
+    "theme_retry_request_id": "599164c9",
+    "retry_confirmed_previous_three_already_sent": true
+  }
 }
