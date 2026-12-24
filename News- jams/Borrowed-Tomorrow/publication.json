@@ -6,7 +6,7 @@
   "scheduled_publication_date": "2026-12-24",
   "itch_status": "published",
   "itch_jam_id": 423636,
-  "material_commit_sha": "46148cebc0a2d0c3f1dd5caca0417c27d1030680",
+  "material_commit_sha": "dbac7e64ed7c4ee729ea459c23153f709e3dde67",
   "schedule": {
     "start": "2026-12-26T08:00:00-05:00",
     "submission_deadline": "2026-12-29T08:00:00-05:00",
@@ -38,16 +38,29 @@
   },
   "discord": {
     "announcements": {
-      "status": "pending"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1509152126440575046/1585667600795570206",
+      "verified_at": "2026-12-24T14:36:59Z",
+      "role_mentions_requested": 12,
+      "role_mentions_in_receipt": 12
     },
     "calendar": {
-      "status": "pending"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1584962888840388880/1585667595431059478",
+      "verified_at": "2026-12-24T14:36:59Z"
     },
     "rules": {
-      "status": "pending"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1509152289984741426/1585667595158163588",
+      "verified_at": "2026-12-24T14:36:59Z"
     },
     "theme": {
-      "status": "pending"
+      "status": "pending",
+      "first_attempt": {
+        "status": "source-incomplete",
+        "verified_at": "2026-12-24T14:36:59Z"
+      },
+      "resolution": "Normalized existing public Theme heading without losing any content; retry through existing bot."
     },
     "submissions": {
       "status": "not_applicable",
@@ -62,7 +75,9 @@
     "Scheduled publication delayed because original package absent; owner authorized full manual fallback.",
     "ImageGen quota reached; original vector artwork successfully used in its place.",
     "Separate official website not confirmed; nine verified icons used.",
-    "Mobile viewport emulation unavailable; CSS responsive rules and desktop checked."
+    "Mobile viewport emulation unavailable; CSS responsive rules and desktop checked.",
+    "First Theme delivery failed closed: exact section heading mismatch; corrected existing public Theme heading and source."
   ],
-  "discord_details_deploy": "6b2c31ee1b243240269c3c23"
+  "discord_details_deploy": "6b2c31ee1b243240269c3c23",
+  "original_material_commit_sha": "46148cebc0a2d0c3f1dd5caca0417c27d1030680"
 }
