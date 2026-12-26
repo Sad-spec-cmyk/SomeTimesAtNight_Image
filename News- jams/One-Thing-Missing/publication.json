@@ -1,0 +1,67 @@
+{
+  "title": "One Thing Missing",
+  "url": "https://itch.io/jam/one-thing-missing",
+  "published_at": "2026-12-26T13:11:06Z",
+  "publication_time_basis": "verified live page and creator dashboard by this timestamp; native Publish Save clicked 2026-12-26T13:10:31.173Z",
+  "scheduled_publication_date": "2026-12-26",
+  "itch_status": "published",
+  "itch_jam_id": 423667,
+  "material_commit_sha": "f0375fc2b7880eeda0e2caec96301179de296a91",
+  "schedule": {
+    "start": "2026-12-28T08:00:00-05:00",
+    "submission_deadline": "2026-12-31T08:00:00-05:00",
+    "voting_start": "2026-12-31T08:00:00-05:00",
+    "voting_end": "2027-01-02T08:00:00-05:00",
+    "public_timezone": "America/New_York"
+  },
+  "design": {
+    "discord_banner": "2304x768 owner-reference original vector artwork, first image verified live and direct Discord invitation",
+    "sections": 32,
+    "social_icons": 9,
+    "faq": 20,
+    "words": 3289,
+    "css": "Verified custom theme persisted, midnight-blue workshop design, amber and cyan accent, responsive stylesheet",
+    "cover": "1260x1000 original cover uploaded; CDN metadata verified",
+    "cover_url": "https://img.itch.zone/aW1nLzM0OTIzNjMxLnBuZw==/original/Uu0%2F%2BM.png",
+    "artwork": "Original graphic/vector layout based on owner's existing Jam visual references; original source verified",
+    "desktop": "visually verified live; no horizontal overflow",
+    "mobile": "responsive stylesheet and package preview verified; actual native narrow viewport unavailable",
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/f0375fc2b7880eeda0e2caec96301179de296a91/News-%20jams/One-Thing-Missing/discord-banner.png"
+  },
+  "voting": {
+    "ranked": true,
+    "voters": "Anyone",
+    "criteria": [
+      "Theme integration",
+      "Originality",
+      "Gameplay",
+      "Presentation",
+      "Audio"
+    ]
+  },
+  "discord": {
+    "announcements": {
+      "status": "not_sent"
+    },
+    "calendar": {
+      "status": "not_sent"
+    },
+    "rules": {
+      "status": "not_sent"
+    },
+    "theme": {
+      "status": "not_sent"
+    },
+    "submissions": {
+      "status": "monitoring"
+    },
+    "winners": {
+      "status": "awaiting_results"
+    }
+  },
+  "errors": [
+    "Scheduled publication delayed because initial creator package reused an existing historical jam title and was incomplete; owner-authorized manual fallback verified.",
+    "Actual mobile viewport unavailable; responsive CSS and package preview verified."
+  ],
+  "discord_details_deploy": "6b2c31ee1b243240269c3c23"
+}
