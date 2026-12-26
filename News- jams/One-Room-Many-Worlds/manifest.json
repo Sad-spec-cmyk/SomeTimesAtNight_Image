@@ -1,0 +1,9 @@
+{
+  "status": "NOT READY",
+  "prepared": "2026-12-26",
+  "missing": [
+    "discord-banner.png",
+    "cover.png"
+  ],
+  "verification": "Pending remote readback and checksums"
+}

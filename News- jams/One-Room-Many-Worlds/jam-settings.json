@@ -1,0 +1,26 @@
+{
+  "title": "One Room, Many Worlds",
+  "slug": "one-room-many-worlds",
+  "theme": "One space, multiple realities",
+  "short_description": "Transform a single room through meaningful changes in rules, perspective or purpose.",
+  "publication": "2026-12-26T14:00:00+01:00",
+  "start": "2026-12-28T14:00:00+01:00",
+  "submission_deadline": "2026-12-31T14:00:00+01:00",
+  "voting_start": "2026-12-31T14:00:00+01:00",
+  "voting_end": "2027-01-02T14:00:00+01:00",
+  "timezone": "Europe/Warsaw",
+  "ranked": true,
+  "voting": "Public",
+  "criteria": [
+    "Theme Interpretation",
+    "Gameplay",
+    "Originality",
+    "Presentation",
+    "Accessibility"
+  ],
+  "visibility": "public",
+  "pricing": "free download",
+  "rating_queue": "recommended; confirm suitability for entry count",
+  "team_size": "unrestricted (host rule)",
+  "prizes": "none announced"
+}
