@@ -61,7 +61,15 @@
   },
   "errors": [
     "Scheduled publication delayed because initial creator package reused an existing historical jam title and was incomplete; owner-authorized manual fallback verified.",
-    "Actual mobile viewport unavailable; responsive CSS and package preview verified."
+    "Actual mobile viewport unavailable; responsive CSS and package preview verified.",
+    "Netlify dashboard explicitly restricted for non-payment; manual Run now inaccessible. No retry or bypass, no payment initiated. Existing production deploy ready; scheduled cron delivery unverified."
   ],
-  "discord_details_deploy": "6b2c31ee1b243240269c3c23"
+  "discord_details_deploy": "6b2c31ee1b243240269c3c23",
+  "discord_verification": {
+    "deployment": "6b2c31ee1b243240269c3c23",
+    "manual_trigger_status": "blocked_by_netlify_non_payment",
+    "observed_at": "2026-12-26T13:12:00Z",
+    "scheduled_cron_status": "unverified",
+    "receipts_confirmed": 0
+  }
 }
