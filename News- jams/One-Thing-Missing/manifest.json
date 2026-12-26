@@ -1,0 +1,97 @@
+{
+  "title": "One Thing Missing",
+  "slug": "one-thing-missing",
+  "status": "READY",
+  "prepared_at": "2026-12-26T13:06:26.215533Z",
+  "scheduled_publication_date": "2026-12-26",
+  "public_timezone": "America/New_York",
+  "language": "en",
+  "description": {
+    "words": 3289,
+    "numbered_sections": 32,
+    "game_ideas": 15,
+    "faq": 20,
+    "social_icons": 9
+  },
+  "artwork": {
+    "method": "Original manually drawn geometric sticker-style poster and Discord graphics rendered into PNG; matched owner Jam folder style.",
+    "cover": "1260x1000",
+    "banner": "2304x768",
+    "reference_examples": [
+      "Jam/TinyDisasterJamDiscord.png",
+      "Jam/OneRoomManyWorlds.png",
+      "Jam/Contraband Jam.png",
+      "Jam/Don’t Look Away Jam.png",
+      "Jam/Last 3 Minutes Jam.png"
+    ],
+    "verified_preview_sizes": [
+      "630x500 cover",
+      "850x283 banner"
+    ]
+  },
+  "verification": {
+    "material_commit": "fc94431b400ee701de1498113bc9faafaff74a31",
+    "round_trip": "All eight actual GitHub files fetched by exact commit as Base64, byte-identical to locally verified material; matching Git blob SHA.",
+    "public_image_links": "Current raw banner and nine official icon PNGs HTTP200 and decoded; banner hash exact.",
+    "production_jam_bot": "Actual current jam-details.mjs makeDetailPayload passes theme, rules and calendar; Theme 708 and Main challenge 745 chars, both under 1024; no webhook request made.",
+    "duplicate_guard": "Existing live One Room Many Worlds rejected; new slug checked absent in hosted-by-SETSAN and GitHub; 26 December 2026 cycle only."
+  },
+  "files": [
+    {
+      "name": "jam-settings.json",
+      "bytes": 1526,
+      "sha256": "eed3f54dc05d307953a8ae0c54911100e91deaabfe76ac1f15dad8834664953a",
+      "git_blob_sha": "4f1e1f79dd0e3119b4bb12c26ebcd4804422745a"
+    },
+    {
+      "name": "theme.json",
+      "bytes": 287,
+      "sha256": "e8754d9a4a6d899be8427d91f06dba27b1edf31e285a4f823bbe0dc09268e236",
+      "git_blob_sha": "8dee5ce660dbe649423fcddbd33273fd68bc3fd9"
+    },
+    {
+      "name": "style.css",
+      "bytes": 2873,
+      "sha256": "26f162ae4acdee198a8f8685267846188ab10df5fbd6c76e20b7ebb7b8784ca6",
+      "git_blob_sha": "dfba65cf990ac64bfc8dcebe64f369da18de8d91"
+    },
+    {
+      "name": "description.html",
+      "bytes": 27422,
+      "sha256": "997fa0961beca6e3a61dbff67eacb12977ec91eb11f9bc585242e6761415cb7b",
+      "git_blob_sha": "2d4f6a63ff786a134c66aa7695448854b44903dd"
+    },
+    {
+      "name": "discord-announcement.txt",
+      "bytes": 685,
+      "sha256": "1163fcb64dd5666bd2628f9aac2f7a2fd203559bf3a6e4e153769a3dd8dc3f15",
+      "git_blob_sha": "91bcf8cf29236e914e4e0b4c03cd23f4379610ea"
+    },
+    {
+      "name": "jam-info.md",
+      "bytes": 1568,
+      "sha256": "cd252304d8612d1bdae3169ea461715038d9d5fcda4e58d1da35cb3a64e0fb83",
+      "git_blob_sha": "bd168d276c65253740b37afb63049a02993408fc"
+    },
+    {
+      "name": "cover.png",
+      "bytes": 138215,
+      "sha256": "23ffa32aa4e1511f32561c5ef8df608e8d36b34a46c2af2b19e5ef5b52c6f66c",
+      "git_blob_sha": "88b0f646af983ed617a3bf16b364718b88d0dbe3",
+      "dimensions": [
+        1260,
+        1000
+      ]
+    },
+    {
+      "name": "discord-banner.png",
+      "bytes": 129574,
+      "sha256": "d3f72fc54d93d623c37602c854b376399eb0ee82669edf065f0beb14e3353730",
+      "git_blob_sha": "0a1829aca0dd37d8c04aba946eb0a93e3f82228e",
+      "dimensions": [
+        2304,
+        768
+      ]
+    }
+  ]
+}
