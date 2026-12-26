@@ -66,8 +66,19 @@
       "verified_at": "2026-12-24T14:38:29Z"
     },
     "submissions": {
-      "status": "not_applicable",
-      "reason": "only actual submitted games"
+      "status": "monitoring",
+      "reason": "actual eligible submitted games only",
+      "receipts": [
+        {
+          "entry_id": "1022242",
+          "game_url": "https://feijiedeai.itch.io/glass-on-loan",
+          "image": "present",
+          "status": "sent",
+          "url": "https://discord.com/channels/1495470417887101042/1509153316356096181/1586375769729536031",
+          "verified_at": "2026-12-26T13:31:25Z",
+          "scheduler_request_id": "01MAS8R3ZZBM1WF2NQBVNQ45PT"
+        }
+      ]
     },
     "winners": {
       "status": "not_applicable",
