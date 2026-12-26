@@ -1,0 +1,10 @@
+🧩 **One Thing Missing — SETSAN Game Jam**
+Something essential is absent. Make that absence playable.
+**Theme:** One Thing Missing — design a game in which one absent element becomes a meaningful part of play.
+**Challenge:** Make the player notice an absence, discover how it affects interaction, and adapt, infer, or build around it.
+📅 Development begins December 28, 2026 at 8:00 AM EST.
+📤 Submission deadline and voting begins December 31, 2026 at 8:00 AM EST.
+🏆 Voting ends January 2, 2027 at 8:00 AM EST.
+🎮 Ranked community jam • Anyone can vote • Any legitimate game engine • Solo or teams
+Join the jam: {{JAM_URL}}
+Discord: https://discord.gg/P8ywVVvC3e

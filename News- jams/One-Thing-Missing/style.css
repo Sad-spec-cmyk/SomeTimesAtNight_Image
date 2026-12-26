@@ -1,0 +1,26 @@
+/* Original One Thing Missing themed layout, scoped to native itch content. */
+.custom-missing-root { color:#f4f2dc; line-height:1.75; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; overflow-wrap:anywhere; }
+.custom-missing-hero { margin:24px 0; padding:36px 22px; background:linear-gradient(108deg,#172c36,#263847); border:2px solid #66e2ce; border-left:12px solid #ffcb56; border-radius:8px; text-align:center; }
+.custom-missing-hero h1 { font-size:clamp(2rem,7vw,3.8rem); margin:0 0 12px; color:#ffcb56; font-weight:900; letter-spacing:-.055em; text-transform:uppercase; }
+.custom-missing-hero p { margin:6px 0; color:#f7f2d6; }
+.custom-missing-panel { margin:18px 0; padding:22px 26px; border-left:4px solid #66e2ce; border-top:1px dashed #597884; background:#202a36; border-radius:0 12px 12px 0; }
+.custom-missing-panel:nth-of-type(4n) { border-left-color:#ff8b6a; }
+.custom-missing-panel:nth-of-type(4n+2) { border-left-color:#ffcb56; background:#24313c; }
+.custom-missing-panel h2 { color:#ffcb56; margin:0 0 14px; font-size:1.45rem; line-height:1.3; letter-spacing:.015em; }
+.custom-missing-panel p { margin:0 0 12px; }
+.custom-missing-panel p:last-child { margin-bottom:0; }
+.custom-missing-panel strong { color:#7ff2dc; }
+.custom-missing-panel a { color:#ffcb56; text-decoration:underline; text-underline-offset:3px; }
+.custom-missing-panel a:hover,.custom-missing-panel a:focus-visible { color:#fff1b7; outline:2px solid #66e2ce; outline-offset:3px; }
+.custom-missing-panel li { margin:9px 0; padding-left:5px; }
+.custom-missing-panel ol,.custom-missing-panel ul { padding-left:24px; }
+.custom-missing-panel table { width:100%; border-collapse:separate; border-spacing:0 6px; font-size:1rem; }
+.custom-missing-panel th { text-align:left; background:#153d43; color:#fff3cb; padding:10px 12px; }
+.custom-missing-panel td { background:#334451; padding:10px 12px; border-bottom:1px solid #557080; }
+.custom-missing-panel dt { font-weight:800; color:#ffcb56; margin:14px 0 2px; padding-top:10px; border-top:1px dashed #5d7781; }
+.custom-missing-panel dd { margin:0 0 14px; color:#f4f2dc; }
+.custom-missing-social { padding:15px 4px; background:#18232c; border:2px dashed #66e2ce; border-radius:12px; }
+.custom-missing-social a { display:inline-flex; padding:4px; border-radius:8px; text-decoration:none; transition:transform .12s ease; }
+.custom-missing-social a:hover { transform:translateY(-3px); }
+@media(prefers-reduced-motion:reduce) { .custom-missing-social a { transition:none; } .custom-missing-social a:hover { transform:none; } }
+@media(max-width:600px) { .custom-missing-hero { padding:22px 12px; } .custom-missing-panel { padding:16px 13px; margin:14px 0; } .custom-missing-panel th,.custom-missing-panel td { padding:8px 6px; font-size:.92rem; } .custom-missing-social img { width:44px!important;height:44px!important; } }
