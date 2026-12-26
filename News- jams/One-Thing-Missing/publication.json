@@ -41,16 +41,38 @@
   },
   "discord": {
     "announcements": {
-      "status": "not_sent"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1509152126440575046/1586375762502623435",
+      "channel_id": "1509152126440575046",
+      "message_id": "1586375762502623435",
+      "verified_at": "2026-12-26T13:31:25Z",
+      "source": "production scheduled function receipt",
+      "roleMentionsRequested": 12,
+      "roleMentionsInReceipt": 12
     },
     "calendar": {
-      "status": "not_sent"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1584962888840388880/1586375762305351775",
+      "channel_id": "1584962888840388880",
+      "message_id": "1586375762305351775",
+      "verified_at": "2026-12-26T13:31:25Z",
+      "source": "production scheduled function receipt"
     },
     "rules": {
-      "status": "not_sent"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1509152289984741426/1586375761869414526",
+      "channel_id": "1509152289984741426",
+      "message_id": "1586375761869414526",
+      "verified_at": "2026-12-26T13:31:25Z",
+      "source": "production scheduled function receipt"
     },
     "theme": {
-      "status": "not_sent"
+      "status": "sent",
+      "url": "https://discord.com/channels/1495470417887101042/1509152672023052318/1586375762313871381",
+      "channel_id": "1509152672023052318",
+      "message_id": "1586375762313871381",
+      "verified_at": "2026-12-26T13:31:25Z",
+      "source": "production scheduled function receipt"
     },
     "submissions": {
       "status": "monitoring"
@@ -69,7 +91,9 @@
     "deployment": "6b2c31ee1b243240269c3c23",
     "manual_trigger_status": "blocked_by_netlify_non_payment",
     "observed_at": "2026-12-26T13:12:00Z",
-    "scheduled_cron_status": "unverified",
-    "receipts_confirmed": 0
+    "scheduled_cron_status": "completed_http_200_with_verified_discord_receipts",
+    "receipts_confirmed": 4,
+    "scheduler_request_id": "01MAS8R3ZZBM1WF2NQBVNQ45PT",
+    "scheduler_invocation_at": "2026-12-26T13:30:53.311Z"
   }
 }
