@@ -15,26 +15,29 @@
     "social_icons": 9
   },
   "artwork": {
-    "method": "Original manually designed and rendered geometric cartographic poster, matching the owner's dark typographic sticker-style Discord banners; no generated imagery or stock reuse.",
+    "method": "Owner-reference-based manual graphic design, original Discord badge artwork cropped without redesign from Jam/TinyDisasterJamDiscord.png, handmade typographic and theme-specific paper map art; no generative imagery.",
     "cover": "1260x1000",
     "banner": "2304x768",
     "reference_examples": [
       "Jam/TinyDisasterJamDiscord.png",
       "Jam/OneRoomManyWorlds.png",
-      "Jam/Contraband Jam.png",
-      "News- jams/Borrowed-Tomorrow/discord-banner.png"
+      "Jam/Contraband Jam.png"
     ],
     "verified_preview_sizes": [
       "630x500 cover",
-      "850x283 banner"
-    ]
+      "900x300 banner"
+    ],
+    "revision": 2,
+    "revision_requested_at": "2026-12-28T17:28:54Z",
+    "revision_material_commit": "7ca6ea52190df5801ad4c1bdf31a38edfb64dfb7"
   },
   "verification": {
     "material_commit": "0311b7ed981e9c5f7af62a2bc57f5fb725ffa282",
     "round_trip": "All eight material files retrieved by exact commit as Base64, byte-identical to locally verified assets and git blob SHA.",
     "public_image_links": "Original banner and nine official icon PNGs HTTP200 and decoded; banner SHA matches.",
     "production_jam_bot": "Actual current jam-details.mjs makeDetailPayload accepted calendar, rules and theme; Theme 544 and Main challenge 805 characters, within embed limits; no webhook request made.",
-    "duplicate_guard": "Native SETSAN dashboard and 16 hosted jams checked; four existing GitHub folders checked; historical SomeTimesAtNight hosted path not found after rename, older jams visible in current dashboard. Creator returned NOT READY zero files. New normalized slug and route-change concept distinct."
+    "duplicate_guard": "Native SETSAN dashboard and 16 hosted jams checked; four existing GitHub folders checked; historical SomeTimesAtNight hosted path not found after rename, older jams visible in current dashboard. Creator returned NOT READY zero files. New normalized slug and route-change concept distinct.",
+    "artwork_revision_round_trip": "Both replacement PNG files were retrieved by exact revision as base64 and matched byte-for-byte; original dimensions preserved and preview checked against reference images. Original v1 remains in git history."
   },
   "files": [
     {
@@ -63,15 +66,15 @@
     },
     {
       "name": "discord-banner.png",
-      "bytes": 87323,
-      "sha256": "4be3f619d2d2fe4996613cb73ccd035a71c5e61d3eaad4b5874c59c6e552a14e",
-      "git_blob_sha": "3bf9cc0888d4c5b4ab0937e7a594748cdf3df82f"
+      "bytes": 627753,
+      "sha256": "9e13ef7fbcde37b4224701130a3a77632a8fccbe077ba0ba894f05718a339ed1",
+      "git_blob_sha": "7e951098ed05137afd33392e627a2aced72a401c"
     },
     {
       "name": "cover.png",
-      "bytes": 63374,
-      "sha256": "57d56a2e24b31a192e742e5ff95f50bbbd74292807d81b7a27f67cfa142e3834",
-      "git_blob_sha": "b3d3240166d7ab41eaad97a2135ddc9d71d08e04"
+      "bytes": 431634,
+      "sha256": "969e22656475a5063ddf729f310f6f5a1cf6b02eb4587029028806a9ab9a3dd3",
+      "git_blob_sha": "91070f6c3925ca218e610fad959179f865f68931"
     },
     {
       "name": "discord-announcement.txt",
