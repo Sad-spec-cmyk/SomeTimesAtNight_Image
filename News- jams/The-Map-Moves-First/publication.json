@@ -16,17 +16,29 @@
     "public_timezone": "America/New_York"
   },
   "design": {
-    "discord_banner": "2304x768 original manually designed cartographic artwork, first image verified live, direct Discord invitation",
+    "discord_banner": "2304×768 reference-based replacement, original Discord badge artwork; native public page loaded exact revision.",
     "sections": 33,
     "social_icons": 9,
     "faq": 20,
     "words": 3650,
     "css": "Verified custom theme persisted; itch-compatible div wrappers, centered social icons with native aspect ratio",
-    "cover": "1260x1000 original cover uploaded; native thumbnail and live Open Graph cover verified",
-    "cover_url": "https://img.itch.zone/aW1nLzM1MTYzMjc3LnBuZw==/original/SQcYK3.png",
+    "cover": "1260×1000 reference-based replacement, new native OG cover URL confirmed",
+    "cover_url": "https://img.itch.zone/aW1nLzM1MjAxMDk3LnBuZw==/original/YpVsHn.png",
     "desktop": "Verified live, all 9 social icons loaded, no horizontal overflow",
     "mobile": "Responsive CSS present; actual narrow native viewport not independently verified",
-    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/The-Map-Moves-First/discord-banner.png"
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/9551dd836763a7c61c46722ede469f6b0656b1f5/News-%20jams/The-Map-Moves-First/discord-banner.png",
+    "artwork_revision": {
+      "version": 2,
+      "verified_at": "2026-12-28T17:37:09.557Z",
+      "commit_sha": "9551dd836763a7c61c46722ede469f6b0656b1f5",
+      "request_message": "Sentinel_9386f3bd63c4819197c44e74c0b38d36",
+      "previous_cover_url": "https://img.itch.zone/aW1nLzM1MTYzMjc3LnBuZw==/original/SQcYK3.png",
+      "previous_banner_commit": "0311b7ed981e9c5f7af62a2bc57f5fb725ffa282",
+      "method": "Manual reference-based artwork, reused owner-supplied Discord icon artwork from TinyDisasterJamDiscord.png; no generative imagery; original files retained in repository history.",
+      "cover_sha256": "969e22656475a5063ddf729f310f6f5a1cf6b02eb4587029028806a9ab9a3dd3",
+      "banner_sha256": "9e13ef7fbcde37b4224701130a3a77632a8fccbe077ba0ba894f05718a339ed1",
+      "native_verification": "Same public jam 423728; edited only cover and banner source; original editor content exact except banner source, 33 headings, 20 FAQ, 9 social icons, dates and voting settings unchanged. Existing Discord messages not reposted."
+    }
   },
   "voting": {
     "ranked": true,
