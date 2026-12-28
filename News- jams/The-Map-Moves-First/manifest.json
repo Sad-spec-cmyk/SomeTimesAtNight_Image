@@ -1,0 +1,89 @@
+{
+  "title": "The Map Moves First",
+  "slug": "the-map-moves-first",
+  "status": "READY",
+  "prepared_at": "2026-12-28T11:33:17.672Z",
+  "scheduled_publication_date": "2026-12-28",
+  "scheduled_publication": "2026-12-28T08:00:00-05:00",
+  "public_timezone": "America/New_York",
+  "language": "en",
+  "description": {
+    "words": 3650,
+    "numbered_sections": 33,
+    "game_ideas": 15,
+    "faq": 20,
+    "social_icons": 9
+  },
+  "artwork": {
+    "method": "Original manually designed and rendered geometric cartographic poster, matching the owner's dark typographic sticker-style Discord banners; no generated imagery or stock reuse.",
+    "cover": "1260x1000",
+    "banner": "2304x768",
+    "reference_examples": [
+      "Jam/TinyDisasterJamDiscord.png",
+      "Jam/OneRoomManyWorlds.png",
+      "Jam/Contraband Jam.png",
+      "News- jams/Borrowed-Tomorrow/discord-banner.png"
+    ],
+    "verified_preview_sizes": [
+      "630x500 cover",
+      "850x283 banner"
+    ]
+  },
+  "verification": {
+    "material_commit": "0311b7ed981e9c5f7af62a2bc57f5fb725ffa282",
+    "round_trip": "All eight material files retrieved by exact commit as Base64, byte-identical to locally verified assets and git blob SHA.",
+    "public_image_links": "Original banner and nine official icon PNGs HTTP200 and decoded; banner SHA matches.",
+    "production_jam_bot": "Actual current jam-details.mjs makeDetailPayload accepted calendar, rules and theme; Theme 544 and Main challenge 805 characters, within embed limits; no webhook request made.",
+    "duplicate_guard": "Native SETSAN dashboard and 16 hosted jams checked; four existing GitHub folders checked; historical SomeTimesAtNight hosted path not found after rename, older jams visible in current dashboard. Creator returned NOT READY zero files. New normalized slug and route-change concept distinct."
+  },
+  "files": [
+    {
+      "name": "jam-settings.json",
+      "bytes": 1660,
+      "sha256": "ee8772f71f7324d90a2b4f967872c9fc3e0dc6bae07d65456b5471e50371c5ae",
+      "git_blob_sha": "7488919536df51b9c7a792a51979cc155478b247"
+    },
+    {
+      "name": "description.html",
+      "bytes": 29141,
+      "sha256": "d0b4ee57e2d45efe7c2ad8a2cb7af0bd80e63334fbd5ab8e011b310a927c2784",
+      "git_blob_sha": "1acce66bd87f5cb2d5e37cb699f55437484ac3bc"
+    },
+    {
+      "name": "style.css",
+      "bytes": 3115,
+      "sha256": "e1b47476fe18798036cc9356b98014c696a6b2a51d7ec6f8343b3661b5f54bf3",
+      "git_blob_sha": "6f3356e6cc07117b1f49f9c8aa51c398f8a7d852"
+    },
+    {
+      "name": "theme.json",
+      "bytes": 294,
+      "sha256": "5201c19173fc2e6ed32cdce1678f51dbc066502b74e1fb85d218f29238ae2efc",
+      "git_blob_sha": "73fb6d13f1723f34931e068b78927904edb8a744"
+    },
+    {
+      "name": "discord-banner.png",
+      "bytes": 87323,
+      "sha256": "4be3f619d2d2fe4996613cb73ccd035a71c5e61d3eaad4b5874c59c6e552a14e",
+      "git_blob_sha": "3bf9cc0888d4c5b4ab0937e7a594748cdf3df82f"
+    },
+    {
+      "name": "cover.png",
+      "bytes": 63374,
+      "sha256": "57d56a2e24b31a192e742e5ff95f50bbbd74292807d81b7a27f67cfa142e3834",
+      "git_blob_sha": "b3d3240166d7ab41eaad97a2135ddc9d71d08e04"
+    },
+    {
+      "name": "discord-announcement.txt",
+      "bytes": 891,
+      "sha256": "bee6094fa37a67a52b3d32e4ca8efb7a7bfff3ded79d7fc6135bc868a479a651",
+      "git_blob_sha": "0916fa8ee17a2a183e3a038732d504ae512b1a7a"
+    },
+    {
+      "name": "jam-info.md",
+      "bytes": 1667,
+      "sha256": "0db0a1436100b6d139827fe48b27926839d0df8c69df15c7b9a966b9d737ac35",
+      "git_blob_sha": "430e41ba8c7f6ff93e7ae43e8f7e05683ef677ff"
+    }
+  ]
+}
