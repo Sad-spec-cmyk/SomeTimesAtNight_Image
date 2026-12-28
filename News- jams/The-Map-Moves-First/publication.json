@@ -67,7 +67,12 @@
   "discord_details_deploy": "6b2c31ee1b243240269c3c23",
   "discord_verification": {
     "deployment": "6b2c31ee1b243240269c3c23",
-    "scheduled_cron_status": "awaiting_normal_scheduler",
-    "receipts_confirmed": 0
+    "scheduled_cron_status": "completed_http_200_no_receipts_visible",
+    "receipts_confirmed": 0,
+    "manual_trigger_status": "blocked_by_netlify_non_payment",
+    "observed_at": "2026-12-28T13:32:13Z",
+    "scheduler_request_id": "01MAYDHMT2KS96XE42NSFCN9GJ",
+    "scheduler_invocation_at": "2026-12-28T13:30:56.194Z",
+    "note": "HTTP 200 and Netlify Functions Scheduler verified; returned log list empty, no proof of any Discord delivery. Do not retry manually or duplicate. Next normal 14:00 UTC check."
   }
 }
