@@ -1,0 +1,36 @@
+{
+  "title": "The Map Moves First",
+  "slug": "the-map-moves-first",
+  "summary": "The route changes. Your destination does not. Make the changing map part of play.",
+  "theme": "The Map Moves First — the world rearranges a route while the player is trying to reach a destination.",
+  "main_challenge": "Create one understandable spatial change that transforms a route, such as a moving corridor, changing bridge, folding neighborhood, rotating room connection, or migrating safe zone. Give the player meaningful decisions before and after the change; the original goal can stay the same.",
+  "publication": "2026-12-28T08:00:00-05:00",
+  "start": "2026-12-30T08:00:00-05:00",
+  "end": "2027-01-02T08:00:00-05:00",
+  "submission_deadline": "2027-01-02T08:00:00-05:00",
+  "voting_start": "2027-01-02T08:00:00-05:00",
+  "voting_end": "2027-01-04T08:00:00-05:00",
+  "timezone": "America/New_York",
+  "ranked": true,
+  "voters": "Anyone",
+  "criteria": [
+    "Theme integration",
+    "Originality",
+    "Gameplay",
+    "Presentation",
+    "Audio"
+  ],
+  "prizes": "None announced",
+  "discord": "https://discord.gg/P8ywVVvC3e",
+  "submission_rules": {
+    "judged_build": "Public and free to access during voting",
+    "engines": "Any legitimate engine",
+    "teams": "Solo or teams of any size",
+    "ai": "Allowed with disclosure and appropriate rights",
+    "preexisting": "Reusable frameworks and properly licensed assets allowed; central gameplay substantially developed during jam",
+    "late": "Not guaranteed",
+    "updates": "Preserve judged build; contact organizer before critical changes"
+  },
+  "community": "Enabled",
+  "visibility": "Published"
+}

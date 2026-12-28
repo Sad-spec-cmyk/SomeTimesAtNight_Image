@@ -1,0 +1,10 @@
+🗺️ **The Map Moves First — SETSAN Game Jam**
+The route changes. Your destination does not. Make the changing map part of play.
+**Theme:** The Map Moves First — the world rearranges a route while the player is trying to reach a destination.
+**Challenge:** Create one understandable spatial change that transforms a route, such as a moving corridor, changing bridge, folding neighborhood, rotating room connection, or migrating safe zone. Give the player meaningful decisions before and after the change; the original goal can stay the same.
+📅 Development begins December 30, 2026 at 8:00 AM EST.
+📤 Submission deadline and voting begins January 2, 2027 at 8:00 AM EST.
+🏆 Voting ends January 4, 2027 at 8:00 AM EST.
+🎮 Ranked community jam • Anyone can vote • Any legitimate game engine • Solo or teams
+Join the jam: {{JAM_URL}}
+Discord: https://discord.gg/P8ywVVvC3e
