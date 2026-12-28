@@ -1,0 +1,73 @@
+{
+  "title": "The Map Moves First",
+  "url": "https://itch.io/jam/the-map-moves-first",
+  "published_at": "2026-12-28T13:00:49Z",
+  "publication_time_basis": "Verified live native page by this timestamp; Published checkbox saved after actual 13:00:09Z.",
+  "scheduled_publication_date": "2026-12-28",
+  "itch_status": "published",
+  "itch_jam_id": 423728,
+  "material_commit_sha": "0311b7ed981e9c5f7af62a2bc57f5fb725ffa282",
+  "manifest_commit_sha": "8b3c397820e7fd649bd16bb9408f1b15318db0e9",
+  "schedule": {
+    "start": "2026-12-30T08:00:00-05:00",
+    "submission_deadline": "2027-01-02T08:00:00-05:00",
+    "voting_start": "2027-01-02T08:00:00-05:00",
+    "voting_end": "2027-01-04T08:00:00-05:00",
+    "public_timezone": "America/New_York"
+  },
+  "design": {
+    "discord_banner": "2304x768 original manually designed cartographic artwork, first image verified live, direct Discord invitation",
+    "sections": 33,
+    "social_icons": 9,
+    "faq": 20,
+    "words": 3650,
+    "css": "Verified custom theme persisted; itch-compatible div wrappers, centered social icons with native aspect ratio",
+    "cover": "1260x1000 original cover uploaded; native thumbnail and live Open Graph cover verified",
+    "cover_url": "https://img.itch.zone/aW1nLzM1MTYzMjc3LnBuZw==/original/SQcYK3.png",
+    "desktop": "Verified live, all 9 social icons loaded, no horizontal overflow",
+    "mobile": "Responsive CSS present; actual narrow native viewport not independently verified",
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/The-Map-Moves-First/discord-banner.png"
+  },
+  "voting": {
+    "ranked": true,
+    "voters": "Anyone",
+    "criteria": [
+      "Theme integration",
+      "Originality",
+      "Gameplay",
+      "Presentation",
+      "Audio"
+    ]
+  },
+  "discord": {
+    "announcements": {
+      "status": "pending_verification"
+    },
+    "calendar": {
+      "status": "pending_verification"
+    },
+    "rules": {
+      "status": "pending_verification"
+    },
+    "theme": {
+      "status": "pending_verification"
+    },
+    "submissions": {
+      "status": "monitoring"
+    },
+    "winners": {
+      "status": "awaiting_results"
+    }
+  },
+  "errors": [
+    "Creator did not deliver the requested package; owner-authorized manual fallback prepared and verified.",
+    "Actual mobile viewport unavailable; responsive CSS and package preview verified.",
+    "Netlify dashboard previously restricted for nonpayment; no manual Run now or deployment attempted. Scheduled cron delivery pending verification."
+  ],
+  "discord_details_deploy": "6b2c31ee1b243240269c3c23",
+  "discord_verification": {
+    "deployment": "6b2c31ee1b243240269c3c23",
+    "scheduled_cron_status": "awaiting_normal_scheduler",
+    "receipts_confirmed": 0
+  }
+}
