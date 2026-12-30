@@ -1,0 +1,81 @@
+{
+  "title": "Sound Has Consequences",
+  "url": "https://itch.io/jam/sound-has-consequences",
+  "published_at": "2026-12-30T13:10:01Z",
+  "publication_time_basis": "Native Published checkbox saved after scheduled 13:00 UTC; public URL independently verified live by this timestamp (not claimed exact server timestamp).",
+  "scheduled_publication_date": "2026-12-30",
+  "itch_status": "published",
+  "itch_jam_id": 423804,
+  "material_commit_sha": "91dbe9a7997fcc00ca8b1e2f76702b68c9a74d29",
+  "manifest_commit_sha": "4579b03d956cdd0f5db2ef5a9593e986f4f6b5ca",
+  "schedule": {
+    "start": "2027-01-01T08:00:00-05:00",
+    "submission_deadline": "2027-01-04T08:00:00-05:00",
+    "voting_start": "2027-01-04T08:00:00-05:00",
+    "voting_end": "2027-01-06T08:00:00-05:00",
+    "public_timezone": "America/New_York",
+    "native_utc_verification": "Public itch.io HTML HTTP200 exact native I.ViewJam id423804 start_date=2027-01-01 13:00:00, end_date=2027-01-04 13:00:00, voting_end_date=2027-01-06 13:00:00 UTC"
+  },
+  "design": {
+    "discord_banner": "2304×768 manual reference-based artwork, original owner's Discord badge from TinyDisasterJamDiscord.png, distinct bell and listener illustration; verified first clickable banner in native preview.",
+    "sections": 33,
+    "social_icons": 9,
+    "faq": 20,
+    "game_ideas": 15,
+    "words": 3665,
+    "css": "Verified custom theme persisted; all 33 sections rendered. Centered icons and aspect ratio preserved.",
+    "cover": "1260×1000 manual original sound-inspired cover, actual native OG image HTTP200 exact-byte SHA.",
+    "cover_url": "https://img.itch.zone/aW1nLzM1NDM0NDEyLnBuZw==/original/ke7IFx.png",
+    "cover_sha256": "f9084ac34b6bfcfafa905979fe9fe8c14fc21c031ca24537697888bb4cb19c99",
+    "desktop": "Verified published page and private preview; all nine icon URLs loaded, no horizontal overflow",
+    "mobile": "Responsive CSS present; actual narrow native viewport not independently verified",
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/Sound-Has-Consequences/discord-banner.png",
+    "banner_sha256": "4e768424a13c11dc0674348cfba075806fb57d1d6389a47a86aa0d593ad2d6f3"
+  },
+  "voting": {
+    "ranked": true,
+    "voters": "Anyone",
+    "criteria": [
+      "Theme integration",
+      "Originality",
+      "Gameplay",
+      "Presentation",
+      "Audio"
+    ]
+  },
+  "discord": {
+    "announcements": {
+      "status": "pending_verification",
+      "channel_id": "1509152126440575046"
+    },
+    "calendar": {
+      "status": "pending_verification",
+      "channel_id": "1584962888840388880"
+    },
+    "rules": {
+      "status": "pending_verification",
+      "channel_id": "1509152289984741426"
+    },
+    "theme": {
+      "status": "pending_verification",
+      "channel_id": "1509152672023052318"
+    },
+    "submissions": {
+      "status": "monitoring"
+    },
+    "winners": {
+      "status": "awaiting_results"
+    }
+  },
+  "errors": [
+    "Creator did not deliver the requested package; owner-authorized manual fallback prepared and verified.",
+    "Native narrow mobile viewport not independently available; responsive CSS and thumbnail previews verified.",
+    "Netlify dashboard previously restricted for nonpayment; no manual Run now or deployment attempted. Await normal scheduled cron receipt."
+  ],
+  "discord_verification": {
+    "scheduled_cron_status": "awaiting_next_normal_scheduled_cron",
+    "receipts_confirmed": 0,
+    "observed_at": "2026-12-30T13:10:23Z",
+    "note": "No manual trigger, duplicate or direct webhook. Verify four separate actual delivery receipts."
+  }
+}
