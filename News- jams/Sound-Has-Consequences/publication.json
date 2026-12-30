@@ -17,20 +17,30 @@
     "native_utc_verification": "Public itch.io HTML HTTP200 exact native I.ViewJam id423804 start_date=2027-01-01 13:00:00, end_date=2027-01-04 13:00:00, voting_end_date=2027-01-06 13:00:00 UTC"
   },
   "design": {
-    "discord_banner": "2304×768 manual reference-based artwork, original owner's Discord badge from TinyDisasterJamDiscord.png, distinct bell and listener illustration; verified first clickable banner in native preview.",
+    "discord_banner": "2304×768 new distinct manual graphic layout with original owner Discord badge, rendered in the actual native jam page.",
     "sections": 33,
     "social_icons": 9,
     "faq": 20,
     "game_ideas": 15,
     "words": 3665,
-    "css": "Verified custom theme persisted; all 33 sections rendered. Centered icons and aspect ratio preserved.",
-    "cover": "1260×1000 manual original sound-inspired cover, actual native OG image HTTP200 exact-byte SHA.",
-    "cover_url": "https://img.itch.zone/aW1nLzM1NDM0NDEyLnBuZw==/original/ke7IFx.png",
-    "cover_sha256": "f9084ac34b6bfcfafa905979fe9fe8c14fc21c031ca24537697888bb4cb19c99",
-    "desktop": "Verified published page and private preview; all nine icon URLs loaded, no horizontal overflow",
-    "mobile": "Responsive CSS present; actual narrow native viewport not independently verified",
+    "css": "Native persisted custom CSS and color palette verified after reload. Chartreuse/pine signal studio; open editorial layout, waveform artwork.",
+    "cover": "1260×1000 replacement cover uploaded and native OG URL confirmed.",
+    "cover_url": "https://img.itch.zone/aW1nLzM1NDcwNzQ1LnBuZw==/original/c1MuwP.png",
+    "cover_sha256": "85b7be5f6a185ec20f37ede53e92362ecf6954cc4b8c615ffe43fd73c9cb1096",
+    "desktop": "Live page verified visually, new banner loads at 2304px natural width.",
+    "mobile": "Responsive CSS and 504×400/1020×340 contact sheet checked; no separate native mobile verification.",
     "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/Sound-Has-Consequences/discord-banner.png",
-    "banner_sha256": "4e768424a13c11dc0674348cfba075806fb57d1d6389a47a86aa0d593ad2d6f3"
+    "banner_sha256": "e440e5e6edb7992115cff38d8086a988c2501bcfd820c27363f286b8b38054ed",
+    "visual_revision": {
+      "requested_at": "2026-12-30T18:25:50Z",
+      "verified_at": "2026-12-30T18:35:00Z",
+      "material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef",
+      "previous_cover_url": "https://img.itch.zone/aW1nLzM1NDM0NDEyLnBuZw==/original/ke7IFx.png",
+      "previous_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/Sound-Has-Consequences/discord-banner.png",
+      "previous_css": "Verified custom theme persisted; all 33 sections rendered. Centered icons and aspect ratio preserved.",
+      "request_message": "Sentinel_a07bffcee9f08191b7aed3964a6930c5",
+      "discord": "Existing messages not reposted, original delivery receipts preserved."
+    }
   },
   "voting": {
     "ranked": true,

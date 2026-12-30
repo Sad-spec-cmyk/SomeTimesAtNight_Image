@@ -16,17 +16,17 @@
     "public_timezone": "America/New_York"
   },
   "design": {
-    "discord_banner": "2304×768 reference-based replacement, original Discord badge artwork; native public page loaded exact revision.",
+    "discord_banner": "2304×768 new distinct manual graphic layout with original owner Discord badge, rendered in the actual native jam page.",
     "sections": 33,
     "social_icons": 9,
     "faq": 20,
     "words": 3650,
-    "css": "Verified custom theme persisted; itch-compatible div wrappers, centered social icons with native aspect ratio",
-    "cover": "1260×1000 reference-based replacement, new native OG cover URL confirmed",
-    "cover_url": "https://img.itch.zone/aW1nLzM1MjAxMDk3LnBuZw==/original/YpVsHn.png",
-    "desktop": "Verified live, all 9 social icons loaded, no horizontal overflow",
-    "mobile": "Responsive CSS present; actual narrow native viewport not independently verified",
-    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/9551dd836763a7c61c46722ede469f6b0656b1f5/News-%20jams/The-Map-Moves-First/discord-banner.png",
+    "css": "Native persisted custom CSS and color palette verified after reload. Transit atlas: cream, navy and red; route-like chapter layout.",
+    "cover": "1260×1000 replacement cover uploaded and native OG URL confirmed.",
+    "cover_url": "https://img.itch.zone/aW1nLzM1NDcwOTI2LnBuZw==/original/0lZZBz.png",
+    "desktop": "Live page verified visually, new banner loads at 2304px natural width.",
+    "mobile": "Responsive CSS and 504×400/1020×340 contact sheet checked; no separate native mobile verification.",
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/0859c368f21ebf1ead60dca705f619ca69df52ef/News-%20jams/The-Map-Moves-First/discord-banner.png",
     "artwork_revision": {
       "version": 2,
       "verified_at": "2026-12-28T17:37:09.557Z",
@@ -38,6 +38,18 @@
       "cover_sha256": "969e22656475a5063ddf729f310f6f5a1cf6b02eb4587029028806a9ab9a3dd3",
       "banner_sha256": "9e13ef7fbcde37b4224701130a3a77632a8fccbe077ba0ba894f05718a339ed1",
       "native_verification": "Same public jam 423728; edited only cover and banner source; original editor content exact except banner source, 33 headings, 20 FAQ, 9 social icons, dates and voting settings unchanged. Existing Discord messages not reposted."
+    },
+    "cover_sha256": "ec846b116aea6f90353286a4670308d523e218dbf06956a6a482d0429b826019",
+    "banner_sha256": "7a1f50f94aea1e51e85ac4c70c2326e2fd60e8e77c20cb0009405eaafb5958de",
+    "visual_revision": {
+      "requested_at": "2026-12-30T18:25:50Z",
+      "verified_at": "2026-12-30T18:35:00Z",
+      "material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef",
+      "previous_cover_url": "https://img.itch.zone/aW1nLzM1MjAxMDk3LnBuZw==/original/YpVsHn.png",
+      "previous_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/9551dd836763a7c61c46722ede469f6b0656b1f5/News-%20jams/The-Map-Moves-First/discord-banner.png",
+      "previous_css": "Verified custom theme persisted; itch-compatible div wrappers, centered social icons with native aspect ratio",
+      "request_message": "Sentinel_a07bffcee9f08191b7aed3964a6930c5",
+      "discord": "Existing messages not reposted, original delivery receipts preserved."
     }
   },
   "voting": {

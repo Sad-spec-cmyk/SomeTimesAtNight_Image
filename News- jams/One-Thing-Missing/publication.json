@@ -15,18 +15,30 @@
     "public_timezone": "America/New_York"
   },
   "design": {
-    "discord_banner": "2304x768 owner-reference original vector artwork, first image verified live and direct Discord invitation",
+    "discord_banner": "2304×768 new distinct manual graphic layout with original owner Discord badge, rendered in the actual native jam page.",
     "sections": 32,
     "social_icons": 9,
     "faq": 20,
     "words": 3289,
-    "css": "Verified custom theme persisted, midnight-blue workshop design, amber and cyan accent, responsive stylesheet",
-    "cover": "1260x1000 original cover uploaded; CDN metadata verified",
-    "cover_url": "https://img.itch.zone/aW1nLzM0OTIzNjMxLnBuZw==/original/Uu0%2F%2BM.png",
+    "css": "Native persisted custom CSS and color palette verified after reload. Crimson/black/paper cutout editorial; serif body with ruled chapters.",
+    "cover": "1260×1000 replacement cover uploaded and native OG URL confirmed.",
+    "cover_url": "https://img.itch.zone/aW1nLzM1NDcwOTk5LnBuZw==/original/V6w%2FdD.png",
     "artwork": "Original graphic/vector layout based on owner's existing Jam visual references; original source verified",
-    "desktop": "visually verified live; no horizontal overflow",
-    "mobile": "responsive stylesheet and package preview verified; actual native narrow viewport unavailable",
-    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/f0375fc2b7880eeda0e2caec96301179de296a91/News-%20jams/One-Thing-Missing/discord-banner.png"
+    "desktop": "Live page verified visually, new banner loads at 2304px natural width.",
+    "mobile": "Responsive CSS and 504×400/1020×340 contact sheet checked; no separate native mobile verification.",
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/148fa63dda944a68e599af1f26ad4a0dda6f4583/News-%20jams/One-Thing-Missing/discord-banner.png",
+    "cover_sha256": "330f14ef1769f86e3e26d0e2f11fb493ca711b67da42d34e69aa911a1b9dfc8e",
+    "banner_sha256": "c26da5f1321e9082b59c5b4da66bf523b7872be448b0f8599e0f035c2e94e0d9",
+    "visual_revision": {
+      "requested_at": "2026-12-30T18:25:50Z",
+      "verified_at": "2026-12-30T18:35:00Z",
+      "material_commit": "148fa63dda944a68e599af1f26ad4a0dda6f4583",
+      "previous_cover_url": "https://img.itch.zone/aW1nLzM0OTIzNjMxLnBuZw==/original/Uu0%2F%2BM.png",
+      "previous_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/f0375fc2b7880eeda0e2caec96301179de296a91/News-%20jams/One-Thing-Missing/discord-banner.png",
+      "previous_css": "Verified custom theme persisted, midnight-blue workshop design, amber and cyan accent, responsive stylesheet",
+      "request_message": "Sentinel_a07bffcee9f08191b7aed3964a6930c5",
+      "discord": "Existing messages not reposted, original delivery receipts preserved."
+    }
   },
   "voting": {
     "ranked": true,
