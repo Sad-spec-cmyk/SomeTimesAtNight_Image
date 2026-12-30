@@ -30,10 +30,10 @@
     ],
     "revision": 2,
     "revision_requested_at": "2026-12-30T18:25:50Z",
-    "revision_material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef"
+    "revision_material_commit": "148fa63dda944a68e599af1f26ad4a0dda6f4583"
   },
   "verification": {
-    "material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef",
+    "material_commit": "148fa63dda944a68e599af1f26ad4a0dda6f4583",
     "round_trip": "All eight material file Git blob SHAs independently checked at exact revision; new art and CSS bytes match local Git blob hashes.",
     "public_image_links": "Original paths preserved; new raw assets to be checked after ref update.",
     "production_jam_bot": "Actual current jam-details.mjs makeDetailPayload passes theme, rules and calendar; Theme 708 and Main challenge 745 chars, both under 1024; no webhook request made.",
@@ -89,9 +89,9 @@
     },
     {
       "name": "discord-banner.png",
-      "bytes": 235504,
-      "sha256": "0d7917c29340608edfa52de27e44ab676ca401344b50f7aa8309d2cdd0ec23c4",
-      "git_blob_sha": "4890ff7d46a8ec784a6eb1c8dd27a3a37a8cbb92",
+      "bytes": 235918,
+      "sha256": "c26da5f1321e9082b59c5b4da66bf523b7872be448b0f8599e0f035c2e94e0d9",
+      "git_blob_sha": "35120d57386fc7c793eabcc9d8989b1795ec0515",
       "dimensions": [
         2304,
         768
