@@ -1,0 +1,36 @@
+{
+  "title": "Sound Has Consequences",
+  "slug": "sound-has-consequences",
+  "summary": "Make noise. Change the outcome. Design a game where what the world hears matters.",
+  "theme": "Sound Has Consequences — something in the game world reacts to the sounds a player makes, chooses, or suppresses.",
+  "main_challenge": "Build one playable cause-and-effect loop in which creating, selecting, delaying, or avoiding a sound changes what happens in the game. A sound might attract a creature, activate a door, reveal a pattern, change a relationship, or redirect a moving object. Let the player learn the relationship and make a meaningful choice; visual or text feedback can represent sound for players who cannot hear it.",
+  "publication": "2026-12-30T08:00:00-05:00",
+  "start": "2027-01-01T08:00:00-05:00",
+  "end": "2027-01-04T08:00:00-05:00",
+  "submission_deadline": "2027-01-04T08:00:00-05:00",
+  "voting_start": "2027-01-04T08:00:00-05:00",
+  "voting_end": "2027-01-06T08:00:00-05:00",
+  "timezone": "America/New_York",
+  "ranked": true,
+  "voters": "Anyone",
+  "criteria": [
+    "Theme integration",
+    "Originality",
+    "Gameplay",
+    "Presentation",
+    "Audio"
+  ],
+  "prizes": "None announced",
+  "discord": "https://discord.gg/P8ywVVvC3e",
+  "submission_rules": {
+    "judged_build": "Public and free to access during voting",
+    "engines": "Any legitimate engine",
+    "teams": "Solo or teams of any size",
+    "ai": "Allowed with disclosure and appropriate rights",
+    "preexisting": "Reusable frameworks and properly licensed assets allowed; central gameplay substantially developed during jam",
+    "late": "Not guaranteed",
+    "updates": "Preserve judged build; contact organizer before critical changes"
+  },
+  "community": "Enabled",
+  "visibility": "Published"
+}

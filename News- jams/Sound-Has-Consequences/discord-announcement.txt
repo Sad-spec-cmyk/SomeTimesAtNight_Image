@@ -1,0 +1,10 @@
+🔊 **Sound Has Consequences — SETSAN Game Jam**
+Make noise. Change the outcome. Design a game where what the world hears matters.
+**Theme:** Sound Has Consequences — something in the game world reacts to the sounds a player makes, chooses, or suppresses.
+**Challenge:** Build one playable cause-and-effect loop in which creating, selecting, delaying, or avoiding a sound changes what happens in the game. A sound might attract a creature, activate a door, reveal a pattern, change a relationship, or redirect a moving object. Let the player learn the relationship and make a meaningful choice; visual or text feedback can represent sound for players who cannot hear it.
+📅 Development begins January 1, 2027 at 8:00 AM EST.
+📤 Submission deadline and voting begins January 4, 2027 at 8:00 AM EST.
+🏆 Voting ends January 6, 2027 at 8:00 AM EST.
+🎮 Ranked community jam • Anyone can vote • Any legitimate game engine • Solo or teams
+Join the jam: {{JAM_URL}}
+Discord: https://discord.gg/P8ywVVvC3e
