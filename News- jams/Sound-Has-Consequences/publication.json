@@ -45,20 +45,34 @@
   },
   "discord": {
     "announcements": {
-      "status": "pending_verification",
-      "channel_id": "1509152126440575046"
+      "status": "sent",
+      "channel_id": "1509152126440575046",
+      "url": "https://discord.com/channels/1495470417887101042/1509152126440575046/1587825324492718196",
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB3JB2AWGBN4XYJZ8BTKZHTZ",
+      "receipt_recorded_at": "2026-12-30T13:31:00.141Z",
+      "role_mentions_requested": 12,
+      "role_mentions_in_receipt": 12
     },
     "calendar": {
-      "status": "pending_verification",
-      "channel_id": "1584962888840388880"
+      "status": "sent",
+      "channel_id": "1584962888840388880",
+      "url": "https://discord.com/channels/1495470417887101042/1584962888840388880/1587825324081684521",
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB3JB2AWGBN4XYJZ8BTKZHTZ",
+      "receipt_recorded_at": "2026-12-30T13:31:00.141Z"
     },
     "rules": {
-      "status": "pending_verification",
-      "channel_id": "1509152289984741426"
+      "status": "sent",
+      "channel_id": "1509152289984741426",
+      "url": "https://discord.com/channels/1495470417887101042/1509152289984741426/1587825324207640679",
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB3JB2AWGBN4XYJZ8BTKZHTZ",
+      "receipt_recorded_at": "2026-12-30T13:31:00.141Z"
     },
     "theme": {
-      "status": "pending_verification",
-      "channel_id": "1509152672023052318"
+      "status": "sent",
+      "channel_id": "1509152672023052318",
+      "url": "https://discord.com/channels/1495470417887101042/1509152672023052318/1587825324152983603",
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB3JB2AWGBN4XYJZ8BTKZHTZ",
+      "receipt_recorded_at": "2026-12-30T13:31:00.141Z"
     },
     "submissions": {
       "status": "monitoring"
@@ -70,12 +84,17 @@
   "errors": [
     "Creator did not deliver the requested package; owner-authorized manual fallback prepared and verified.",
     "Native narrow mobile viewport not independently available; responsive CSS and thumbnail previews verified.",
-    "Netlify dashboard previously restricted for nonpayment; no manual Run now or deployment attempted. Await normal scheduled cron receipt."
+    "Netlify dashboard previously restricted for nonpayment; no manual Run now or deployment attempted. Normal scheduled cron later confirmed all four deliveries."
   ],
   "discord_verification": {
-    "scheduled_cron_status": "awaiting_next_normal_scheduled_cron",
-    "receipts_confirmed": 0,
-    "observed_at": "2026-12-30T13:10:23Z",
-    "note": "No manual trigger, duplicate or direct webhook. Verify four separate actual delivery receipts."
+    "scheduled_cron_status": "completed_four_receipts_confirmed",
+    "receipts_confirmed": 4,
+    "request_id": "01MB3JB2AWGBN4XYJZ8BTKZHTZ",
+    "scheduled_invocation_at": "2026-12-30T13:30:55.70802225Z",
+    "observed_at": "2026-12-30T13:54:34Z",
+    "http_status": 200,
+    "registry_fresh": true,
+    "receipt_recorded_at": "2026-12-30T13:31:00.141Z",
+    "note": "Four separate actual sent receipt URLs from genuine Netlify Functions Scheduler. No direct webhook, manual trigger, duplicate or deployment."
   }
 }
