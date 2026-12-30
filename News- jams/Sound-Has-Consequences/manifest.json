@@ -1,0 +1,97 @@
+{
+  "title": "Sound Has Consequences",
+  "slug": "sound-has-consequences",
+  "status": "READY",
+  "prepared_at": "2026-12-30T13:03:08.886710+00:00",
+  "scheduled_publication_date": "2026-12-30",
+  "public_timezone": "America/New_York",
+  "language": "en",
+  "description": {
+    "words": 3665,
+    "numbered_sections": 33,
+    "game_ideas": 15,
+    "faq": 20,
+    "social_icons": 9
+  },
+  "artwork": {
+    "method": "Original manual vector-style print illustration and typography, actual source Discord badge crop from owner TinyDisasterJamDiscord.png; no generative imagery; distinct bell, listener and signal rings.",
+    "cover": "1260x1000",
+    "banner": "2304x768",
+    "reference_examples": [
+      "Jam/TinyDisasterJamDiscord.png",
+      "Jam/OneRoomManyWorlds.png",
+      "Jam/Contraband Jam.png",
+      "Jam/Last 3 Minutes Jam.png"
+    ],
+    "verified_preview_sizes": [
+      "630x500 cover",
+      "900x300 banner"
+    ]
+  },
+  "verification": {
+    "material_commit": "91dbe9a7997fcc00ca8b1e2f76702b68c9a74d29",
+    "round_trip": "All eight actual GitHub files fetched by exact commit as Base64, byte-identical to local verified material; matching Git blob SHA.",
+    "public_image_links": "Raw banner and nine official icon PNGs HTTP200 and decoded, banner hash exact.",
+    "production_jam_bot": "Current previously retrieved jam-details.mjs makeDetailPayload accepts Theme (504 chars), Main challenge (845 chars), Rules and Calendar; dry-run only.",
+    "duplicate_guard": "Main entire News- jams folder and SETSAN native dashboard/public hosted history verified, old username hosted-by-sometimesatnight not found after rename; proposed public slug returned not found. December 30 cycle only."
+  },
+  "files": [
+    {
+      "name": "jam-settings.json",
+      "bytes": 1793,
+      "sha256": "d025980c89c8d9e4c78cc213e6ec56f90162c305a7c09444c9a70459f6dd5e7a",
+      "git_blob_sha": "d31d58aa255c9c273d39e5c907fc5f36d2daea59"
+    },
+    {
+      "name": "theme.json",
+      "bytes": 303,
+      "sha256": "988b08bdfa5df10540445795c9d650da35c22cc8f7426667c69888d2ee12519c",
+      "git_blob_sha": "816f14f3e6130559164bf8cef0b7b6ff2ff1e936"
+    },
+    {
+      "name": "style.css",
+      "bytes": 3171,
+      "sha256": "65b3ae235b8d0c48f98241435a87c4d2b11f02573be73efa4d7949d65e0ded56",
+      "git_blob_sha": "49d733b635618ed58daca7dcaf8bc99e08c967f8"
+    },
+    {
+      "name": "description.html",
+      "bytes": 29628,
+      "sha256": "7d471e12fe763b8d3067392530f81b3c99ba9a88d8d1c4ec5b579296f576beb9",
+      "git_blob_sha": "62e85644bf9cd493164b12c8797e81f0731cef2e"
+    },
+    {
+      "name": "discord-announcement.txt",
+      "bytes": 1016,
+      "sha256": "6d96defbfb128645f7875bff49b51f2ed17da52584b1a5ca031ce11880f5b136",
+      "git_blob_sha": "140d1d7ac1dbf871dc4da6d763b990ea2e1056ac"
+    },
+    {
+      "name": "jam-info.md",
+      "bytes": 1717,
+      "sha256": "788371b84ae1f09becf13fb93e8e93e26539c011d944c7569b060100a2f88016",
+      "git_blob_sha": "f885246c0f23664bf5341c7a437c7ad2718e4ae4"
+    },
+    {
+      "name": "cover.png",
+      "bytes": 424742,
+      "sha256": "f9084ac34b6bfcfafa905979fe9fe8c14fc21c031ca24537697888bb4cb19c99",
+      "git_blob_sha": "0acde0a17b0ca54ef703d4217e86ae95885cde16",
+      "dimensions": [
+        1260,
+        1000
+      ]
+    },
+    {
+      "name": "discord-banner.png",
+      "bytes": 651733,
+      "sha256": "4e768424a13c11dc0674348cfba075806fb57d1d6389a47a86aa0d593ad2d6f3",
+      "git_blob_sha": "e2a3d2d3f08f17f6647689548b307c7d2c84087f",
+      "dimensions": [
+        2304,
+        768
+      ]
+    }
+  ]
+}
+
