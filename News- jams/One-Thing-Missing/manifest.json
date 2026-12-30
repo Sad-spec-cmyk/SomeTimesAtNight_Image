@@ -14,7 +14,7 @@
     "social_icons": 9
   },
   "artwork": {
-    "method": "Original manually drawn geometric sticker-style poster and Discord graphics rendered into PNG; matched owner Jam folder style.",
+    "method": "Manual cut-out editorial typography, crimson/black paper grid and visibly missing tile; original Discord badge from owner reference.",
     "cover": "1260x1000",
     "banner": "2304x768",
     "reference_examples": [
@@ -25,16 +25,20 @@
       "Jam/Last 3 Minutes Jam.png"
     ],
     "verified_preview_sizes": [
-      "630x500 cover",
-      "850x283 banner"
-    ]
+      "504x400 cover",
+      "1020x340 banner"
+    ],
+    "revision": 2,
+    "revision_requested_at": "2026-12-30T18:25:50Z",
+    "revision_material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef"
   },
   "verification": {
-    "material_commit": "fc94431b400ee701de1498113bc9faafaff74a31",
-    "round_trip": "All eight actual GitHub files fetched by exact commit as Base64, byte-identical to locally verified material; matching Git blob SHA.",
-    "public_image_links": "Current raw banner and nine official icon PNGs HTTP200 and decoded; banner hash exact.",
+    "material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef",
+    "round_trip": "All eight material file Git blob SHAs independently checked at exact revision; new art and CSS bytes match local Git blob hashes.",
+    "public_image_links": "Original paths preserved; new raw assets to be checked after ref update.",
     "production_jam_bot": "Actual current jam-details.mjs makeDetailPayload passes theme, rules and calendar; Theme 708 and Main challenge 745 chars, both under 1024; no webhook request made.",
-    "duplicate_guard": "Existing live One Room Many Worlds rejected; new slug checked absent in hosted-by-SETSAN and GitHub; 26 December 2026 cycle only."
+    "duplicate_guard": "Existing live One Room Many Worlds rejected; new slug checked absent in hosted-by-SETSAN and GitHub; 26 December 2026 cycle only.",
+    "artwork_revision_round_trip": "Four replacement file blobs locally hashed and independently read by exact commit; visual comparison completed."
   },
   "files": [
     {
@@ -46,14 +50,14 @@
     {
       "name": "theme.json",
       "bytes": 287,
-      "sha256": "e8754d9a4a6d899be8427d91f06dba27b1edf31e285a4f823bbe0dc09268e236",
-      "git_blob_sha": "8dee5ce660dbe649423fcddbd33273fd68bc3fd9"
+      "sha256": "95f216e3da721e15227f1f97d0df2070c41d08bd1104812a61a28cdfe2d84e5b",
+      "git_blob_sha": "2629921c81443e869fb5f898816043f7a245efb6"
     },
     {
       "name": "style.css",
-      "bytes": 2873,
-      "sha256": "26f162ae4acdee198a8f8685267846188ab10df5fbd6c76e20b7ebb7b8784ca6",
-      "git_blob_sha": "dfba65cf990ac64bfc8dcebe64f369da18de8d91"
+      "bytes": 1926,
+      "sha256": "ac8ad4481d5fd18f0d2ffa07a86e931dc3629acefbcdfcecf114abd507b01b97",
+      "git_blob_sha": "0c33fac31285efb144e1aa5e19bb84a9928a0e9c"
     },
     {
       "name": "description.html",
@@ -75,9 +79,9 @@
     },
     {
       "name": "cover.png",
-      "bytes": 138215,
-      "sha256": "23ffa32aa4e1511f32561c5ef8df608e8d36b34a46c2af2b19e5ef5b52c6f66c",
-      "git_blob_sha": "88b0f646af983ed617a3bf16b364718b88d0dbe3",
+      "bytes": 100630,
+      "sha256": "330f14ef1769f86e3e26d0e2f11fb493ca711b67da42d34e69aa911a1b9dfc8e",
+      "git_blob_sha": "95ab318fa69fa22dee6dcf8ffbae38f5f8b14992",
       "dimensions": [
         1260,
         1000
@@ -85,9 +89,9 @@
     },
     {
       "name": "discord-banner.png",
-      "bytes": 129574,
-      "sha256": "d3f72fc54d93d623c37602c854b376399eb0ee82669edf065f0beb14e3353730",
-      "git_blob_sha": "0a1829aca0dd37d8c04aba946eb0a93e3f82228e",
+      "bytes": 235504,
+      "sha256": "0d7917c29340608edfa52de27e44ab676ca401344b50f7aa8309d2cdd0ec23c4",
+      "git_blob_sha": "4890ff7d46a8ec784a6eb1c8dd27a3a37a8cbb92",
       "dimensions": [
         2304,
         768

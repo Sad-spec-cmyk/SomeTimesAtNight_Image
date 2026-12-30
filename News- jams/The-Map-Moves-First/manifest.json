@@ -15,7 +15,7 @@
     "social_icons": 9
   },
   "artwork": {
-    "method": "Owner-reference-based manual graphic design, original Discord badge artwork cropped without redesign from Jam/TinyDisasterJamDiscord.png, handmade typographic and theme-specific paper map art; no generative imagery.",
+    "method": "Manual transit-atlas print composition: cream/navy route map, red detour and original Discord badge from owner reference.",
     "cover": "1260x1000",
     "banner": "2304x768",
     "reference_examples": [
@@ -24,20 +24,20 @@
       "Jam/Contraband Jam.png"
     ],
     "verified_preview_sizes": [
-      "630x500 cover",
-      "900x300 banner"
+      "504x400 cover",
+      "1020x340 banner"
     ],
-    "revision": 2,
-    "revision_requested_at": "2026-12-28T17:28:54Z",
-    "revision_material_commit": "7ca6ea52190df5801ad4c1bdf31a38edfb64dfb7"
+    "revision": 3,
+    "revision_requested_at": "2026-12-30T18:25:50Z",
+    "revision_material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef"
   },
   "verification": {
-    "material_commit": "0311b7ed981e9c5f7af62a2bc57f5fb725ffa282",
-    "round_trip": "All eight material files retrieved by exact commit as Base64, byte-identical to locally verified assets and git blob SHA.",
-    "public_image_links": "Original banner and nine official icon PNGs HTTP200 and decoded; banner SHA matches.",
+    "material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef",
+    "round_trip": "All eight material file Git blob SHAs independently checked at exact revision; new art and CSS bytes match local Git blob hashes.",
+    "public_image_links": "Original paths preserved; new raw assets to be checked after ref update.",
     "production_jam_bot": "Actual current jam-details.mjs makeDetailPayload accepted calendar, rules and theme; Theme 544 and Main challenge 805 characters, within embed limits; no webhook request made.",
     "duplicate_guard": "Native SETSAN dashboard and 16 hosted jams checked; four existing GitHub folders checked; historical SomeTimesAtNight hosted path not found after rename, older jams visible in current dashboard. Creator returned NOT READY zero files. New normalized slug and route-change concept distinct.",
-    "artwork_revision_round_trip": "Both replacement PNG files were retrieved by exact revision as base64 and matched byte-for-byte; original dimensions preserved and preview checked against reference images. Original v1 remains in git history."
+    "artwork_revision_round_trip": "Four replacement file blobs locally hashed and independently read by exact commit; visual comparison completed."
   },
   "files": [
     {
@@ -54,27 +54,27 @@
     },
     {
       "name": "style.css",
-      "bytes": 3115,
-      "sha256": "e1b47476fe18798036cc9356b98014c696a6b2a51d7ec6f8343b3661b5f54bf3",
-      "git_blob_sha": "6f3356e6cc07117b1f49f9c8aa51c398f8a7d852"
+      "bytes": 1971,
+      "sha256": "f25484142ae04dd5473c1e71956fbb878ee1233250b8170a3640bb8cd3b3781c",
+      "git_blob_sha": "f408a786860f666cdc3a497967691ee01e5f6353"
     },
     {
       "name": "theme.json",
-      "bytes": 294,
-      "sha256": "5201c19173fc2e6ed32cdce1678f51dbc066502b74e1fb85d218f29238ae2efc",
-      "git_blob_sha": "73fb6d13f1723f34931e068b78927904edb8a744"
+      "bytes": 287,
+      "sha256": "a64eac22711cf5ee359704221e9cf314df63603d04e0a7b5c959a203f3ce99ef",
+      "git_blob_sha": "13ac51a0f4e05216c92deea06c91d056bbe822b3"
     },
     {
       "name": "discord-banner.png",
-      "bytes": 627753,
-      "sha256": "9e13ef7fbcde37b4224701130a3a77632a8fccbe077ba0ba894f05718a339ed1",
-      "git_blob_sha": "7e951098ed05137afd33392e627a2aced72a401c"
+      "bytes": 252781,
+      "sha256": "7a1f50f94aea1e51e85ac4c70c2326e2fd60e8e77c20cb0009405eaafb5958de",
+      "git_blob_sha": "ca6f759c4d443edfedca40e75b3a115a3283d5d8"
     },
     {
       "name": "cover.png",
-      "bytes": 431634,
-      "sha256": "969e22656475a5063ddf729f310f6f5a1cf6b02eb4587029028806a9ab9a3dd3",
-      "git_blob_sha": "91070f6c3925ca218e610fad959179f865f68931"
+      "bytes": 97745,
+      "sha256": "ec846b116aea6f90353286a4670308d523e218dbf06956a6a482d0429b826019",
+      "git_blob_sha": "cb7c878713fb674d025ec5fc5ce28b3a747fc7d2"
     },
     {
       "name": "discord-announcement.txt",

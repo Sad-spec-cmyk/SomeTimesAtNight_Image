@@ -14,7 +14,7 @@
     "social_icons": 9
   },
   "artwork": {
-    "method": "Original manual vector-style print illustration and typography, actual source Discord badge crop from owner TinyDisasterJamDiscord.png; no generative imagery; distinct bell, listener and signal rings.",
+    "method": "Manual signal studio print composition: chartreuse/pine visual waveform, speaker and original Discord badge from owner reference.",
     "cover": "1260x1000",
     "banner": "2304x768",
     "reference_examples": [
@@ -24,16 +24,20 @@
       "Jam/Last 3 Minutes Jam.png"
     ],
     "verified_preview_sizes": [
-      "630x500 cover",
-      "900x300 banner"
-    ]
+      "504x400 cover",
+      "1020x340 banner"
+    ],
+    "revision": 2,
+    "revision_requested_at": "2026-12-30T18:25:50Z",
+    "revision_material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef"
   },
   "verification": {
-    "material_commit": "91dbe9a7997fcc00ca8b1e2f76702b68c9a74d29",
-    "round_trip": "All eight actual GitHub files fetched by exact commit as Base64, byte-identical to local verified material; matching Git blob SHA.",
-    "public_image_links": "Raw banner and nine official icon PNGs HTTP200 and decoded, banner hash exact.",
+    "material_commit": "0859c368f21ebf1ead60dca705f619ca69df52ef",
+    "round_trip": "All eight material file Git blob SHAs independently checked at exact revision; new art and CSS bytes match local Git blob hashes.",
+    "public_image_links": "Original paths preserved; new raw assets to be checked after ref update.",
     "production_jam_bot": "Current previously retrieved jam-details.mjs makeDetailPayload accepts Theme (504 chars), Main challenge (845 chars), Rules and Calendar; dry-run only.",
-    "duplicate_guard": "Main entire News- jams folder and SETSAN native dashboard/public hosted history verified, old username hosted-by-sometimesatnight not found after rename; proposed public slug returned not found. December 30 cycle only."
+    "duplicate_guard": "Main entire News- jams folder and SETSAN native dashboard/public hosted history verified, old username hosted-by-sometimesatnight not found after rename; proposed public slug returned not found. December 30 cycle only.",
+    "artwork_revision_round_trip": "Four replacement file blobs locally hashed and independently read by exact commit; visual comparison completed."
   },
   "files": [
     {
@@ -44,15 +48,15 @@
     },
     {
       "name": "theme.json",
-      "bytes": 303,
-      "sha256": "988b08bdfa5df10540445795c9d650da35c22cc8f7426667c69888d2ee12519c",
-      "git_blob_sha": "816f14f3e6130559164bf8cef0b7b6ff2ff1e936"
+      "bytes": 291,
+      "sha256": "db7062703e787c48b91c84dec10931f3b98ff150f19a0bc6ab8f273a7f6985cf",
+      "git_blob_sha": "b92dfbd1e08880f468c10f55859121b443fffa6a"
     },
     {
       "name": "style.css",
-      "bytes": 3171,
-      "sha256": "65b3ae235b8d0c48f98241435a87c4d2b11f02573be73efa4d7949d65e0ded56",
-      "git_blob_sha": "49d733b635618ed58daca7dcaf8bc99e08c967f8"
+      "bytes": 1883,
+      "sha256": "4c8c8923cbdb406c831fa64a4728b2836d2f5da377c5d73a9fe75f71914fbca4",
+      "git_blob_sha": "276077018670d44d8c98d7890875539d59e2d73b"
     },
     {
       "name": "description.html",
@@ -74,9 +78,9 @@
     },
     {
       "name": "cover.png",
-      "bytes": 424742,
-      "sha256": "f9084ac34b6bfcfafa905979fe9fe8c14fc21c031ca24537697888bb4cb19c99",
-      "git_blob_sha": "0acde0a17b0ca54ef703d4217e86ae95885cde16",
+      "bytes": 102676,
+      "sha256": "85b7be5f6a185ec20f37ede53e92362ecf6954cc4b8c615ffe43fd73c9cb1096",
+      "git_blob_sha": "41cbcb035586362988f84093504ac6d3be87b780",
       "dimensions": [
         1260,
         1000
@@ -84,9 +88,9 @@
     },
     {
       "name": "discord-banner.png",
-      "bytes": 651733,
-      "sha256": "4e768424a13c11dc0674348cfba075806fb57d1d6389a47a86aa0d593ad2d6f3",
-      "git_blob_sha": "e2a3d2d3f08f17f6647689548b307c7d2c84087f",
+      "bytes": 233638,
+      "sha256": "e440e5e6edb7992115cff38d8086a988c2501bcfd820c27363f286b8b38054ed",
+      "git_blob_sha": "4b7a734b0acaa3f756f528bf80fb950b2b62b14d",
       "dimensions": [
         2304,
         768
@@ -94,4 +98,3 @@
     }
   ]
 }
-
