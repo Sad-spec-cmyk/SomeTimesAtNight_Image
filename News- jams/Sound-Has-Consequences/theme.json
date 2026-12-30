@@ -1,10 +1,10 @@
 {
-  "background": "#100f1b",
-  "content_background": "#1d192d",
-  "text": "#fff3dc",
-  "link": "#ffce79",
-  "accent": "#ff876d",
-  "secondary_accent": "#a99aff",
+  "background": "#101e19",
+  "content_background": "#14251e",
+  "text": "#f1f0d7",
+  "link": "#c8f55c",
+  "accent": "#c8f55c",
+  "secondary_accent": "#91b894",
   "font": "sans-serif",
-  "style": "Midnight signal poster: warm ivory type, punchy tangerine sound waves and violet ink against charcoal"
+  "style": "Signal studio / fluorescent chartreuse / dark pine / oversized typographic editorial grid"
 }

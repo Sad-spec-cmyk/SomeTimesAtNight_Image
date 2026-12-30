@@ -1,10 +1,10 @@
 {
-  "background": "#131721",
-  "content_background": "#202a36",
-  "text": "#f4f2dc",
-  "link": "#ffcb56",
-  "accent": "#66e2ce",
-  "secondary_accent": "#ff8b6a",
+  "background": "#222124",
+  "content_background": "#e7dfd1",
+  "text": "#222124",
+  "link": "#a92436",
+  "accent": "#a92436",
+  "secondary_accent": "#6d3839",
   "font": "sans-serif",
-  "style": "Midnight-blue workshop poster, brushed amber labels, cyan dashed missing-piece motifs"
+  "style": "Cut-out print / structural absence / paper black and crimson / compact ruled chapters"
 }

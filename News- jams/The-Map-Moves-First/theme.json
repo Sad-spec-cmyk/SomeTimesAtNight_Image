@@ -1,10 +1,10 @@
 {
-  "background": "#17131e",
-  "content_background": "#25202f",
-  "text": "#fff2d6",
-  "link": "#f9b548",
-  "accent": "#fa7658",
-  "secondary_accent": "#94dfb5",
+  "background": "#e6d9bb",
+  "content_background": "#fcf2d8",
+  "text": "#18354a",
+  "link": "#9b281e",
+  "accent": "#bd3429",
+  "secondary_accent": "#18354a",
   "font": "sans-serif",
-  "style": "Cartographic print workshop: cream paper, coral route arrows, deep plum ink, mint topo marks"
+  "style": "Transit atlas / cream cartographic paper / navy and red routes / editorial navigation"
 }

@@ -1,26 +1,13 @@
-/* Original One Thing Missing themed layout, scoped to native itch content. */
-.custom-missing-root { color:#f4f2dc; line-height:1.75; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; overflow-wrap:anywhere; }
-.custom-missing-hero { margin:24px 0; padding:36px 22px; background:linear-gradient(108deg,#172c36,#263847); border:2px solid #66e2ce; border-left:12px solid #ffcb56; border-radius:8px; text-align:center; }
-.custom-missing-hero h1 { font-size:clamp(2rem,7vw,3.8rem); margin:0 0 12px; color:#ffcb56; font-weight:900; letter-spacing:-.055em; text-transform:uppercase; }
-.custom-missing-hero p { margin:6px 0; color:#f7f2d6; }
-.custom-missing-panel { margin:18px 0; padding:22px 26px; border-left:4px solid #66e2ce; border-top:1px dashed #597884; background:#202a36; border-radius:0 12px 12px 0; }
-.custom-missing-panel:nth-of-type(4n) { border-left-color:#ff8b6a; }
-.custom-missing-panel:nth-of-type(4n+2) { border-left-color:#ffcb56; background:#24313c; }
-.custom-missing-panel h2 { color:#ffcb56; margin:0 0 14px; font-size:1.45rem; line-height:1.3; letter-spacing:.015em; }
-.custom-missing-panel p { margin:0 0 12px; }
-.custom-missing-panel p:last-child { margin-bottom:0; }
-.custom-missing-panel strong { color:#7ff2dc; }
-.custom-missing-panel a { color:#ffcb56; text-decoration:underline; text-underline-offset:3px; }
-.custom-missing-panel a:hover,.custom-missing-panel a:focus-visible { color:#fff1b7; outline:2px solid #66e2ce; outline-offset:3px; }
-.custom-missing-panel li { margin:9px 0; padding-left:5px; }
-.custom-missing-panel ol,.custom-missing-panel ul { padding-left:24px; }
-.custom-missing-panel table { width:100%; border-collapse:separate; border-spacing:0 6px; font-size:1rem; }
-.custom-missing-panel th { text-align:left; background:#153d43; color:#fff3cb; padding:10px 12px; }
-.custom-missing-panel td { background:#334451; padding:10px 12px; border-bottom:1px solid #557080; }
-.custom-missing-panel dt { font-weight:800; color:#ffcb56; margin:14px 0 2px; padding-top:10px; border-top:1px dashed #5d7781; }
-.custom-missing-panel dd { margin:0 0 14px; color:#f4f2dc; }
-.custom-missing-social { padding:15px 4px; background:#18232c; border:2px dashed #66e2ce; border-radius:12px; }
-.custom-missing-social a { display:inline-flex; padding:4px; border-radius:8px; text-decoration:none; transition:transform .12s ease; }
-.custom-missing-social a:hover { transform:translateY(-3px); }
-@media(prefers-reduced-motion:reduce) { .custom-missing-social a { transition:none; } .custom-missing-social a:hover { transform:none; } }
-@media(max-width:600px) { .custom-missing-hero { padding:22px 12px; } .custom-missing-panel { padding:16px 13px; margin:14px 0; } .custom-missing-panel th,.custom-missing-panel td { padding:8px 6px; font-size:.92rem; } .custom-missing-social img { width:44px!important;height:44px!important; } }
+.custom-missing-root{font-family:Georgia,serif;color:#222124;line-height:1.76;overflow-wrap:anywhere}
+.custom-missing-hero{margin:24px 0 36px;border-block:6px solid #222124;padding:28px 0;text-align:center;background:#e7dfd1}
+.custom-missing-hero h1{font-family:Arial,sans-serif;line-height:1.05;font-weight:900;color:#a92436;font-size:clamp(2rem,6.4vw,4rem);letter-spacing:-.045em;margin:0 0 18px}
+.custom-missing-hero p{color:#222124;margin:9px 0;font-size:1.15rem}
+.custom-missing-panel{padding:24px 0 23px;margin:0;border-bottom:2px dashed #9d8e82}
+.custom-missing-panel h2{font-family:Arial,sans-serif;font-weight:800;color:#a92436;font-size:1.55rem;letter-spacing:-.02em;line-height:1.3;margin:0 0 14px}
+.custom-missing-panel p{margin:0 0 12px}.custom-missing-panel strong,.custom-missing-panel dt{color:#a92436}
+.custom-missing-panel a{color:#a92436;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}.custom-missing-panel a:hover{color:#222124}
+.custom-missing-panel ul,.custom-missing-panel ol{padding-left:24px}.custom-missing-panel li{margin:7px 0}
+.custom-missing-panel table{width:100%;border-collapse:collapse}.custom-missing-panel th{background:#222124;color:#e7dfd1;text-align:left;font-family:Arial,sans-serif}.custom-missing-panel td,.custom-missing-panel th{padding:11px;border-bottom:1px solid #b5a396}
+.custom-missing-panel dt{font-family:Arial,sans-serif;font-weight:800;margin:19px 0 4px}.custom-missing-panel dd{margin:0 0 10px}
+.custom-missing-social{padding:17px 0;text-align:center;border-block:5px solid #222124}.custom-missing-social a{display:inline-block;padding:4px}.custom-missing-social a:hover{outline:2px dashed #a92436}
+@media(max-width:620px){.custom-missing-hero{padding:20px 4px}.custom-missing-panel h2{font-size:1.3rem}.custom-missing-panel td,.custom-missing-panel th{padding:6px}.custom-missing-social img{width:44px!important;height:auto!important}}
