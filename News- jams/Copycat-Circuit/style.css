@@ -1,0 +1,40 @@
+.custom-copycat-manual{box-sizing:border-box;font-family:Verdana,Arial,sans-serif;line-height:1.75;color:#171c35;background:#fff1d1;overflow-wrap:anywhere;padding:0 12px 10px}
+.custom-copycat-manual *{box-sizing:border-box}
+.custom-copycat-marquee{position:relative;margin:20px 0 16px;padding:22px 30px 26px;background:#171c35;color:#fff1d1;border:3px solid #171c35;box-shadow:6px 6px 0 #d88a21;text-align:left}
+.custom-copycat-marquee h1{font-family:Impact,"Arial Black",Arial,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.025em;line-height:.96;font-size:clamp(2.4rem,8vw,5.25rem);color:#ffbc42;text-shadow:3px 3px 0 #315464;margin:12px 0 16px}
+.custom-copycat-marquee .custom-copycat-kicker{display:inline-block;margin:0 0 3px;padding:4px 10px;background:#63e5d2;color:#171c35;font-weight:900;font-size:.81rem;letter-spacing:.08em}
+.custom-copycat-marquee .custom-copycat-motto{font-size:clamp(1rem,3vw,1.35rem);font-weight:900;margin:0 0 4px;color:#63e5d2}
+.custom-copycat-marquee p{margin:8px 0}
+.custom-copycat-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:26px 0 28px}
+.custom-copycat-split div{border:2px solid #171c35;padding:15px 18px;background:#ffbc42}
+.custom-copycat-split div:nth-child(even){background:#63e5d2}
+.custom-copycat-split strong{font-family:"Courier New",monospace;font-size:1.18rem;letter-spacing:.065em;color:#171c35}
+.custom-copycat-split p{margin:7px 0 0}
+.custom-copycat-leaf{position:relative;margin:24px 0 34px;padding:4px 0 24px;border-bottom:1px dashed #bda67f}
+.custom-copycat-leaf h2{color:#171c35;background:#ffbc42;display:inline-block;max-width:100%;font-size:1.5rem;font-family:Verdana,Arial,sans-serif;font-weight:900;line-height:1.28;margin:0 0 16px;padding:8px 15px 9px;border:2px solid #171c35;box-shadow:3px 3px 0 #171c35}
+.custom-copycat-leaf:nth-child(3n) h2{background:#63e5d2}
+.custom-copycat-leaf p{margin:0 0 12px}
+.custom-copycat-leaf strong{color:#171c35}
+.custom-copycat-leaf a{color:#165763;text-underline-offset:3px;font-weight:700}
+.custom-copycat-leaf a:hover{color:#854000;text-decoration:underline}
+.custom-copycat-leaf ul,.custom-copycat-leaf ol{padding-left:25px;margin:10px 0 18px}
+.custom-copycat-leaf li{margin:6px 0;padding-left:4px}
+.custom-copycat-ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.custom-copycat-ideas li{background:#fbe2aa;padding:10px 12px;border-left:4px solid #bd6f29;margin:0 0 6px;break-inside:avoid}
+.custom-copycat-ideas li:nth-child(even){background:#dcf4df;border-left-color:#248e81}
+.custom-copycat-ideas strong{display:block;color:#171c35;margin-bottom:3px}
+.custom-copycat-clock{width:100%;border:2px solid #171c35;border-collapse:collapse;line-height:1.45;margin:7px 0 18px}
+.custom-copycat-clock th,.custom-copycat-clock td{border-bottom:1px solid #bda67f;text-align:left;padding:11px 12px}
+.custom-copycat-clock th{background:#171c35;color:#63e5d2}
+.custom-copycat-clock tbody tr:nth-child(even){background:#fbe2aa}
+.custom-copycat-check li,.custom-copycat-criteria li{margin:0 0 10px}
+.custom-copycat-faq{display:grid;grid-template-columns:minmax(0,1fr);margin:8px 0 0}
+.custom-copycat-faq dt{font-weight:900;color:#171c35;border-left:5px solid #bd6f29;padding:7px 10px;background:#fae3b2;margin-top:12px}
+.custom-copycat-faq dd{padding:9px 13px 10px;margin:0;border-left:5px solid #d6bd93}
+.custom-copycat-faq dt:nth-of-type(even){border-left-color:#248e81;background:#dcf4df}
+.custom-copycat-last{padding-bottom:10px;border-bottom:0}
+.custom-copycat-social{padding:12px 0 18px;text-align:center;border-top:2px solid #171c35}
+.custom-copycat-social a{display:inline-block;margin:5px;line-height:1}
+.custom-copycat-social a:hover{outline:2px solid #165763;outline-offset:3px}
+@media(max-width:640px){.custom-copycat-manual{padding:0 4px 6px}.custom-copycat-marquee{padding:18px 14px;box-shadow:4px 4px 0 #d88a21}.custom-copycat-split{grid-template-columns:minmax(0,1fr)}.custom-copycat-leaf h2{font-size:1.18rem;padding:7px 10px}.custom-copycat-ideas{grid-template-columns:minmax(0,1fr)}.custom-copycat-clock th,.custom-copycat-clock td{font-size:.87rem;padding:7px 6px}.custom-copycat-social img{width:44px!important;height:auto!important}}
+@media(prefers-reduced-motion:reduce){.custom-copycat-manual *{transition:none!important;animation:none!important}}

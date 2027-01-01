@@ -1,0 +1,36 @@
+{
+  "title": "Copycat Circuit",
+  "slug": "copycat-circuit",
+  "summary": "Make one move. Play the second. Build a game where imitation changes the rules.",
+  "theme": "Copycat Circuit — a second game element copies, mirrors, records and replays, or transforms a player action or pattern; the copy must meaningfully affect gameplay.",
+  "main_challenge": "Build a playable loop with three connected steps: an original action, an observable imitation, and a consequence that changes the player's options. Give players at least one chance to make a meaningful decision using knowledge of that relationship. A mirrored companion, delayed recording, copied card or transformed pattern could create a useful shortcut, a challenge, a new option or a fair obstacle. Make the cause and effect readable. Decorative copies or repeated animations alone are insufficient.",
+  "publication": "2027-01-01T08:00:00-05:00",
+  "start": "2027-01-03T08:00:00-05:00",
+  "end": "2027-01-06T08:00:00-05:00",
+  "submission_deadline": "2027-01-06T08:00:00-05:00",
+  "voting_start": "2027-01-06T08:00:00-05:00",
+  "voting_end": "2027-01-08T08:00:00-05:00",
+  "timezone": "America/New_York",
+  "ranked": true,
+  "voters": "Anyone",
+  "criteria": [
+    "Theme integration",
+    "Originality",
+    "Gameplay",
+    "Presentation",
+    "Audio"
+  ],
+  "prizes": "None announced",
+  "discord": "https://discord.gg/P8ywVVvC3e",
+  "submission_rules": {
+    "judged_build": "Public and free to access during voting; playable on stated supported platform; short theme explanation, controls and applicable credits/disclosures",
+    "engines": "Any legitimate engine",
+    "teams": "Solo or teams of any size",
+    "ai": "Allowed with disclosure and appropriate rights",
+    "preexisting": "Reusable frameworks and properly licensed assets allowed; central gameplay substantially developed during jam",
+    "late": "Not guaranteed",
+    "updates": "Preserve judged build; contact organizer before critical changes"
+  },
+  "community": "Enabled",
+  "visibility": "Published"
+}

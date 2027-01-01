@@ -1,0 +1,13 @@
+🕹️ **Copycat Circuit — SETSAN Game Jam**
+Make one move. Play the second. Build a game where imitation changes the rules.
+
+**Theme:** A second game element copies, mirrors, records and replays, or transforms a player action or pattern; the copy must meaningfully affect gameplay.
+**Challenge:** Build a playable loop with three connected steps: an original action, an observable imitation, and a consequence that changes the player's options. Give players at least one meaningful decision based on that relationship. Decorative copies alone are not enough.
+
+📅 Development begins January 3, 2027 at 8:00 AM EST.
+📤 Submission deadline and voting begins January 6, 2027 at 8:00 AM EST.
+🏆 Voting ends January 8, 2027 at 8:00 AM EST.
+
+🎮 Ranked community jam • Anyone can vote • Any legitimate game engine • Solo or teams
+Join the jam: {{JAM_URL}}
+Discord: https://discord.gg/P8ywVVvC3e
