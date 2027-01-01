@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1260" height="1000" viewBox="0 0 1260 1000">
+<defs>
+ <g id="cat"><path d="M-145 24 L-170 -119 Q-172 -138 -155 -131 L-66 -77 Q0 -97 66 -77 L155 -131 Q172 -140 170 -119 L145 24 Q145 102 73 127 Q0 153 -73 127 Q-145 102 -145 24Z" fill="currentColor" stroke="#101323" stroke-width="14" stroke-linejoin="round"/>
+ <path d="M-136 -112 -80 -72 -120 -53Z M136 -112 80 -72 120 -53Z" fill="#101323" opacity=".72"/>
+ <path d="M-105 22 Q-76 -12 -42 8 M42 8 Q76 -12 105 22" fill="none" stroke="#101323" stroke-width="15" stroke-linecap="round"/>
+ <path d="M-23 42 Q0 31 23 42 L0 60Z" fill="#101323"/>
+ <path d="M0 60 Q-25 87 -48 60 M0 60 Q25 87 48 60" fill="none" stroke="#101323" stroke-width="8" stroke-linecap="round"/>
+ <path d="M-100 61 -160 49 M-100 77 -158 87 M100 61 160 49 M100 77 158 87" stroke="#101323" stroke-width="8" stroke-linecap="round"/></g>
+ <g id="spark"><path d="M0 -22 L6 -6 L23 0 L6 6 L0 22 L-6 6 L-23 0 L-6 -6Z" fill="currentColor"/></g>
+ <g id="clyde"><path d="M56 19 Q79 8 103 7 L112 19 Q140 15 168 19 L177 7 Q203 8 225 19 Q252 54 256 104 Q230 126 197 133 L183 112 Q196 109 207 102 Q140 124 73 102 Q84 109 97 112 L83 133 Q50 126 24 104 Q28 54 56 19Z" fill="#FFF" />
+ <ellipse cx="93" cy="69" rx="19" ry="22" fill="#6662E9"/><ellipse cx="187" cy="69" rx="19" ry="22" fill="#6662E9"/></g>
+ </defs>
+<rect width="1260" height="1000" fill="#171C35"/>
+<path d="M0 395 L1260 160 V1000 H0Z" fill="#FFF1D1"/>
+<path d="M0 410 L1260 175" stroke="#FFBC42" stroke-width="28"/>
+<path d="M0 438 L1260 203" stroke="#63E5D2" stroke-width="12"/>
+<path d="M0 850 L1260 620 V1000 H0Z" fill="#FFBC42"/>
+<path d="M0 862 L1260 632" stroke="#171C35" stroke-width="8"/>
+<rect x="22" y="22" width="1216" height="956" rx="20" fill="none" stroke="#101323" stroke-width="8"/>
+<rect x="41" y="41" width="1178" height="918" rx="12" fill="none" stroke="#FFF1D1" stroke-width="2" opacity=".7"/>
+<path d="M53 505 H143 L198 560 H269" fill="none" stroke="#171C35" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M53 553 H118 L178 613 H253" fill="none" stroke="#171C35" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1204 430 H1124 L1050 504 H994" fill="none" stroke="#171C35" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1204 480 H1161 L1088 554 H1013" fill="none" stroke="#171C35" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#171C35"><circle cx="269" cy="560" r="13"/><circle cx="253" cy="613" r="9"/><circle cx="994" cy="504" r="13"/><circle cx="1013" cy="554" r="9"/></g>
+<g transform="rotate(-5 620 230)">
+<text x="640" y="87" fill="#FFF1D1" font-family="Space Grotesk" font-size="35" font-weight="700" font-style="normal" text-anchor="middle" letter-spacing="8">SETSAN  /  GAME JAM</text>
+<text x="640" y="238" fill="#101323" font-family="Barlow Condensed" font-size="184" font-weight="700" font-style="italic" text-anchor="middle" stroke="#101323" stroke-width="14" paint-order="stroke">COPYCAT</text>
+<text x="630" y="228" fill="#FFF1D1" font-family="Barlow Condensed" font-size="184" font-weight="700" font-style="italic" text-anchor="middle" >COPYCAT</text>
+<text x="640" y="392" fill="#101323" font-family="Barlow Condensed" font-size="184" font-weight="700" font-style="italic" text-anchor="middle" stroke="#101323" stroke-width="18" paint-order="stroke">CIRCUIT</text>
+<text x="630" y="380" fill="#63E5D2" font-family="Barlow Condensed" font-size="184" font-weight="700" font-style="italic" text-anchor="middle" >CIRCUIT</text>
+</g>
+<g transform="translate(630 630) scale(1.05)">
+ <circle r="246" fill="#171C35" stroke="#101323" stroke-width="15"/>
+ <path d="M-188 147 A238 238 0 0 1 32 -236" fill="none" stroke="#FFBC42" stroke-width="22" stroke-linecap="round"/>
+ <path d="M188 -147 A238 238 0 0 1 -32 236" fill="none" stroke="#63E5D2" stroke-width="22" stroke-linecap="round"/>
+ <path d="M-194 147 L-185 88  -133 129Z" fill="#FFBC42"/><path d="M194 -147 L185 -88 133 -129Z" fill="#63E5D2"/>
+ <g transform="translate(-94 -61) rotate(-13) scale(.83)" style="color:#FFBC42"><use xlink:href="#cat"/></g>
+ <g transform="translate(97 68) rotate(13) scale(.83)" style="color:#63E5D2"><use xlink:href="#cat"/></g>
+ <path d="M-16 -23 H21 L21 -59 L72 0 L21 59 L21 23 H-16Z" fill="#FFF1D1" stroke="#101323" stroke-width="11" stroke-linejoin="round"/>
+ <g style="color:#FFF1D1" transform="translate(173 -185)"><use xlink:href="#spark"/></g>
+ <g style="color:#FFF1D1" transform="translate(-176 180) scale(.72)"><use xlink:href="#spark"/></g>
+ </g>
+<g style="color:#171C35" transform="translate(165 699) scale(1.7)"><use xlink:href="#spark"/></g>
+<g style="color:#171C35" transform="translate(1110 370) scale(1.45)"><use xlink:href="#spark"/></g>
+<g transform="translate(630 914)">
+ <path d="M-510 -26 H510 L482 36 H-482Z" fill="#171C35"/>
+ <text x="0" y="20" fill="#FFF1D1" font-family="Barlow Condensed" font-size="46" font-weight="700" font-style="normal" text-anchor="middle" letter-spacing="2">ONE MOVE. TWO CONSEQUENCES.</text>
+</g>
+</svg>

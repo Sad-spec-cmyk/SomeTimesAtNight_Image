@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2304" height="768" viewBox="0 0 2304 768">
+<defs>
+ <g id="cat"><path d="M-145 24 L-170 -119 Q-172 -138 -155 -131 L-66 -77 Q0 -97 66 -77 L155 -131 Q172 -140 170 -119 L145 24 Q145 102 73 127 Q0 153 -73 127 Q-145 102 -145 24Z" fill="currentColor" stroke="#101323" stroke-width="14" stroke-linejoin="round"/>
+ <path d="M-136 -112 -80 -72 -120 -53Z M136 -112 80 -72 120 -53Z" fill="#101323" opacity=".72"/>
+ <path d="M-105 22 Q-76 -12 -42 8 M42 8 Q76 -12 105 22" fill="none" stroke="#101323" stroke-width="15" stroke-linecap="round"/>
+ <path d="M-23 42 Q0 31 23 42 L0 60Z" fill="#101323"/>
+ <path d="M0 60 Q-25 87 -48 60 M0 60 Q25 87 48 60" fill="none" stroke="#101323" stroke-width="8" stroke-linecap="round"/>
+ <path d="M-100 61 -160 49 M-100 77 -158 87 M100 61 160 49 M100 77 158 87" stroke="#101323" stroke-width="8" stroke-linecap="round"/></g>
+ <g id="spark"><path d="M0 -22 L6 -6 L23 0 L6 6 L0 22 L-6 6 L-23 0 L-6 -6Z" fill="currentColor"/></g>
+ <g id="clyde"><path d="M56 19 Q79 8 103 7 L112 19 Q140 15 168 19 L177 7 Q203 8 225 19 Q252 54 256 104 Q230 126 197 133 L183 112 Q196 109 207 102 Q140 124 73 102 Q84 109 97 112 L83 133 Q50 126 24 104 Q28 54 56 19Z" fill="#FFF" />
+ <ellipse cx="93" cy="69" rx="19" ry="22" fill="#6662E9"/><ellipse cx="187" cy="69" rx="19" ry="22" fill="#6662E9"/></g>
+ </defs>
+<rect width="2304" height="768" fill="transparent"/>
+<rect x="20" y="20" width="2264" height="728" rx="70" fill="#101323" stroke="#171C35" stroke-width="14"/>
+<rect x="37" y="37" width="2230" height="694" rx="56" fill="none" stroke="#63E5D2" stroke-width="5"/>
+<path d="M64 580 H2208" stroke="#171C35" stroke-width="2"/>
+<path d="M74 575 L295 350 448 350 503 296" fill="none" stroke="#6662E9" stroke-width="14" opacity=".18"/>
+<path d="M2240 93 H2104 L2040 157" stroke="#FFBC42" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path d="M2240 138 H2130 L2081 187" stroke="#63E5D2" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="2040" cy="157" r="13" fill="#FFBC42"/><circle cx="2081" cy="187" r="11" fill="#63E5D2"/>
+<g transform="translate(97 128)">
+ <path d="M65 16 H318 Q390 16 390 88 V318 Q390 382 326 382 H300 L344 446 L236 382 H65 Q-4 382 -4 313 V85 Q-4 16 65 16Z" fill="#4440AA" stroke="#101323" stroke-width="15" transform="translate(13 17)"/>
+ <path d="M65 16 H318 Q390 16 390 88 V318 Q390 382 326 382 H300 L344 446 L236 382 H65 Q-4 382 -4 313 V85 Q-4 16 65 16Z" fill="#6662E9" stroke="#8E8BFF" stroke-width="8"/>
+ <g transform="translate(23 104) scale(1.2)"><use xlink:href="#clyde"/></g>
+ <path d="M22 -13 -10 -46 M76 -29 70 -73 M-18 37 -63 29" stroke="#928FFF" stroke-width="17" stroke-linecap="round"/>
+</g>
+<g transform="translate(1942 303) scale(0.86)">
+ <circle r="246" fill="#171C35" stroke="#101323" stroke-width="15"/>
+ <path d="M-188 147 A238 238 0 0 1 32 -236" fill="none" stroke="#FFBC42" stroke-width="22" stroke-linecap="round"/>
+ <path d="M188 -147 A238 238 0 0 1 -32 236" fill="none" stroke="#63E5D2" stroke-width="22" stroke-linecap="round"/>
+ <path d="M-194 147 L-185 88  -133 129Z" fill="#FFBC42"/><path d="M194 -147 L185 -88 133 -129Z" fill="#63E5D2"/>
+ <g transform="translate(-94 -61) rotate(-13) scale(.83)" style="color:#FFBC42"><use xlink:href="#cat"/></g>
+ <g transform="translate(97 68) rotate(13) scale(.83)" style="color:#63E5D2"><use xlink:href="#cat"/></g>
+ <path d="M-16 -23 H21 L21 -59 L72 0 L21 59 L21 23 H-16Z" fill="#FFF1D1" stroke="#101323" stroke-width="11" stroke-linejoin="round"/>
+ <g style="color:#FFF1D1" transform="translate(173 -185)"><use xlink:href="#spark"/></g>
+ <g style="color:#FFF1D1" transform="translate(-176 180) scale(.72)"><use xlink:href="#spark"/></g>
+ </g>
+<g transform="rotate(-4 1110 278)">
+ <text x="566" y="107" fill="#FFF1D1" font-family="Space Grotesk" font-size="38" font-weight="700" font-style="normal" text-anchor="start" letter-spacing="5">SETSAN  /  COMMUNITY GAME JAM</text>
+ <text x="580" y="272" fill="#101323" font-family="Barlow Condensed" font-size="192" font-weight="700" font-style="italic" text-anchor="start" stroke="#101323" stroke-width="20">COPYCAT</text>
+ <text x="566" y="257" fill="#FFF1D1" font-family="Barlow Condensed" font-size="192" font-weight="700" font-style="italic" text-anchor="start" >COPYCAT</text>
+ <text x="580" y="439" fill="#101323" font-family="Barlow Condensed" font-size="192" font-weight="700" font-style="italic" text-anchor="start" stroke="#101323" stroke-width="20">CIRCUIT</text>
+ <text x="566" y="424" fill="#FFBC42" font-family="Barlow Condensed" font-size="192" font-weight="700" font-style="italic" text-anchor="start" >CIRCUIT</text>
+ <text x="575" y="480" fill="#63E5D2" font-family="Space Grotesk" font-size="48" font-weight="700" font-style="normal" text-anchor="start" >Make one move. Play the second.</text>
+</g>
+<g style="color:#63E5D2" transform="translate(1533 150) scale(1.2)"><use xlink:href="#spark"/></g>
+<g style="color:#FFBC42" transform="translate(1542 360) scale(.9)"><use xlink:href="#spark"/></g>
+<path d="M87 557 H2217" stroke="#6662E9" stroke-width="4" opacity=".75"/>
+<text x="1152" y="634" fill="#FFF1D1" font-family="Barlow Condensed" font-size="69" font-weight="700" font-style="normal" text-anchor="middle" letter-spacing="2">JOIN THE COPYCAT CIRCUIT DISCORD</text>
+<text x="1152" y="698" fill="#63E5D2" font-family="Space Grotesk" font-size="41" font-weight="700" font-style="normal" text-anchor="middle" letter-spacing="2">CHAT  •  HELP  •  PROGRESS  •  ANNOUNCEMENTS</text>
+</svg>

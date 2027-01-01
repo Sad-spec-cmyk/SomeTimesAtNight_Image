@@ -14,7 +14,7 @@
     "social_icons": 9
   },
   "artwork": {
-    "method": "Manual original amber and ink arcade print composition; individually hand-drawn pixel-sprite pair, duplicated action diagram, custom typography, hand-traced original Discord badge from owner's OneRoomManyWorlds.png; no generative image generation.",
+    "method": "Revised original hand-authored vector poster and Discord invitation artwork. Clean flat-shaded mascot silhouettes, mirrored circuit emblem, custom typesetting; no generative image generation or AI raster imagery.",
     "cover": "1260x1000",
     "banner": "2304x768",
     "reference_examples": [
@@ -24,11 +24,13 @@
       "Jam/uni.png"
     ],
     "verified_preview_sizes": [
-      "756x600 cover",
-      "1020x340 banner"
+      "882x700 cover",
+      "1000x333 banner"
     ],
     "previous_comparison": "Seven recent hosted games, actual source prior five banners, real gallery for seven: Sound Has Consequences, The Map Moves First, One Thing Missing, Borrowed Tomorrow, The World Has a Glitch, The Light Blinks Twice, Last Train, No Driver.",
-    "comparison_library_id": "libfile_fde3_f-b089652ee7008191a5c65f504de728f8_72a8ce6dd9f0819186fe6e8ad5ee7368"
+    "comparison_library_id": "libfile_fde3_f-b089652ee7008191a5c65f504de728f8_72a8ce6dd9f0819186fe6e8ad5ee7368",
+    "original_pre_revision_commit": "385925aac7b1f861ff833699e250cdfa8b93ea37",
+    "revision": "2027-01-01 owner feedback: removed panel-based pixel design, redesigned both artworks with simple illustrated motif and owner reference layout."
   },
   "verification": {
     "material_commit": "b6ce4e7a98dbf59c371b3ca5bbc42a8e4cf9042f",
@@ -38,7 +40,8 @@
     "duplicate_guard": "Main entire News- jams folder, native SETSAN dashboard and 16 public hosted-by-setsan jam history checked; proposed public slug returned not found. Only January 1 cycle.",
     "date_markers": "Jan1/3/6/8 13:00 UTC = 08:00 AM EST; exact settings.",
     "heading_compatibility": "2027-01-01: 33 section headings normalized for existing jam-details parser; all non-heading HTML identical. Local known production-source candidate returns calendar/rules/theme payloads, required fields <=1024. Native saved same markup excluding final newline; public headings, cover, banner, dates and no overflow verified. Normal scheduler verification pending.",
-    "heading_compatibility_commit": "a2af2543eee16fd69bccb255baeb27362de2d068"
+    "heading_compatibility_commit": "a2af2543eee16fd69bccb255baeb27362de2d068",
+    "artwork_revision": "Both PNG dimensions, SHA-256 and exact Git blob SHA verified; original SVG source also preserved in this revision. Native cover upload and public verification pending."
   },
   "files": [
     {
@@ -73,9 +76,9 @@
     },
     {
       "name": "discord-banner.png",
-      "bytes": 231098,
-      "sha256": "8c8ba9ba1c8a1c098d659beea35669cdd19c22f03b71d8a32878ecd75007c479",
-      "git_blob_sha": "7f417aaa4e5d695716aebc4e76d88b99b6f273af",
+      "bytes": 204837,
+      "sha256": "4e6de4e7d17a7e1d5c602f789f7b72806d6b95061d9b031ca91a58bc05705755",
+      "git_blob_sha": "a9dfad489cbd09d20f2e551e559f19307692add1",
       "dimensions": [
         2304,
         768
@@ -89,9 +92,9 @@
     },
     {
       "name": "cover.png",
-      "bytes": 134406,
-      "sha256": "3a6c8bd9ad986fdcf6c30177e978e5e3de66633fb4f159b97a11d07e258eeaa1",
-      "git_blob_sha": "e03e2e9100199ece7e0ed4aa71bb27df56634f9a",
+      "bytes": 176719,
+      "sha256": "0ef9f79c989dc8b72d594b20cfa8ba179f3182b0590d762a2bad8242b0e35bfd",
+      "git_blob_sha": "8a5e1d29805cce519191d174a72e368e329d0843",
       "dimensions": [
         1260,
         1000
