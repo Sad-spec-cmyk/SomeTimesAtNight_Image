@@ -17,7 +17,7 @@
     "native_utc_verification": "Native public title markers Jan3 13:00UTC and Jan6 13:00UTC; native persisted voting end Jan8 14:00 Europe/Warsaw, converted Jan8 13UTC, public published schedule Jan8 8AM EST."
   },
   "design": {
-    "discord_banner": "2304×768 original vector composition; exact owner Discord badge from Jam/TinyDisasterJamDiscord.png, mirrored cat circuit symbol",
+    "discord_banner": "2304×768 original vector composition; owner's exact Discord badge from Jam/TinyDisasterJamDiscord.png; native public render verified",
     "sections": 33,
     "social_icons": 9,
     "faq": 20,
@@ -27,7 +27,7 @@
     "cover": "1260×1000 revised original vector poster; uploaded and native og:image verified",
     "cover_url": "https://img.itch.zone/aW1nLzM1NzQxNjQyLnBuZw==/original/lmp9kn.png",
     "cover_sha256": "0ef9f79c989dc8b72d594b20cfa8ba179f3182b0590d762a2bad8242b0e35bfd",
-    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/Copycat-Circuit/discord-banner.png",
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/7ad0995ad925e7a8fc3f48b31a233528df3e8b3e/News-%20jams/Copycat-Circuit/discord-banner.png",
     "banner_sha256": "f36fa6a90ce744412b951b34a7763bbd55d5db8afb685c95acc0323aa0485ea1"
   },
   "voting": {
@@ -109,6 +109,9 @@
     "method": "Hand-authored original SVG paths and typography, exact owner Discord badge reused from Jam/TinyDisasterJamDiscord.png; no generative image generation",
     "verified": "Native cover replacement, Jam saved alert, new OG cover URL, public 2304x768 banner rendered and invite unchanged, all 33 sections preserved, 2 joined, dates and voting settings identical before save.",
     "discord": "Existing publications unchanged; no duplicate notification sent.",
-    "banner_refinement": "Owner-provided badge isolated without replacing the original Discord mark; same banner URL and invite."
+    "banner_refinement": "Owner-provided badge isolated, raw image pinned to artwork commit to prevent stale cache. Only banner src changed; native Jam saved and public render confirmed.",
+    "banner_commit": "7ad0995ad925e7a8fc3f48b31a233528df3e8b3e",
+    "native_saved_html_sha256": "072a5d757e6399b79da5bf81a25799cc7e1d4dd38740fb77d043116f8933825a",
+    "description_sha256": "fe0863b25b9c029e74cb544a372bd39f827b667dd3c336837146680b30db0816"
   }
 }

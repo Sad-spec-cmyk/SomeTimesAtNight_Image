@@ -31,7 +31,7 @@
     "comparison_library_id": "libfile_fde3_f-b089652ee7008191a5c65f504de728f8_72a8ce6dd9f0819186fe6e8ad5ee7368",
     "original_pre_revision_commit": "385925aac7b1f861ff833699e250cdfa8b93ea37",
     "revision": "2027-01-01 owner feedback: removed panel-based pixel design, redesigned both artworks with simple illustrated motif and owner reference layout.",
-    "revision_commit": "a8ea6ccbbe66334627fb631fbbc25f7695e887ff",
+    "revision_commit": "7ad0995ad925e7a8fc3f48b31a233528df3e8b3e",
     "owner_badge_reference": "Jam/TinyDisasterJamDiscord.png"
   },
   "verification": {
@@ -43,7 +43,7 @@
     "date_markers": "Jan1/3/6/8 13:00 UTC = 08:00 AM EST; exact settings.",
     "heading_compatibility": "2027-01-01: 33 section headings normalized for existing jam-details parser; all non-heading HTML identical. Local known production-source candidate returns calendar/rules/theme payloads, required fields <=1024. Native saved same markup excluding final newline; public headings, cover, banner, dates and no overflow verified. Normal scheduler verification pending.",
     "heading_compatibility_commit": "a2af2543eee16fd69bccb255baeb27362de2d068",
-    "artwork_revision": "Both PNG dimensions, SHA-256 and exact Git blob SHA verified; original SVG source preserved. Native cover upload, Jam saved alert, new OG cover URL, invite and 33 headings/settings preserved. Owner's exact reference badge substituted in banner, public refresh verification pending."
+    "artwork_revision": "Exact PNG size/SHA-256 and Git blob SHAs, original SVG sources, authentic owner's reference badge, fresh native cover OG and pinned banner URL render verified. Only image source changed in description; all 33 sections, settings, dates and voting preserved."
   },
   "files": [
     {
@@ -88,9 +88,9 @@
     },
     {
       "name": "description.html",
-      "bytes": 28609,
-      "sha256": "8ca46cf8d8d7dba9faf654015e68305f2e0e404ef185f14f521b47386aec52cc",
-      "git_blob_sha": "f5ebe04d2d08501a949e78a0bf7b4a9fd0279056"
+      "bytes": 28645,
+      "sha256": "fe0863b25b9c029e74cb544a372bd39f827b667dd3c336837146680b30db0816",
+      "git_blob_sha": "4bf744548794d7759fa93ccfa0e279c6ab0ad86e"
     },
     {
       "name": "cover.png",
