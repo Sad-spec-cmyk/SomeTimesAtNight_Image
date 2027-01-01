@@ -43,21 +43,32 @@
   },
   "discord": {
     "announcements": {
-      "status": "awaiting_normal_cron",
+      "status": "sent",
       "channel_id": "1509152126440575046",
-      "role_mentions_requested": 12
+      "role_mentions_requested": 12,
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB8Q4DZKXF27PSQFCN65PJ1M",
+      "receipt_recorded_at": "2027-01-01T13:30:59.218Z",
+      "url": "https://discord.com/channels/1495470417887101042/1509152126440575046/1588550090967228417",
+      "role_mentions_in_receipt": 12
     },
     "calendar": {
-      "status": "awaiting_normal_cron",
-      "channel_id": "1584962888840388880"
+      "status": "sent",
+      "channel_id": "1584962888840388880",
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB8Q4DZKXF27PSQFCN65PJ1M",
+      "receipt_recorded_at": "2027-01-01T13:30:59.218Z",
+      "url": "https://discord.com/channels/1495470417887101042/1584962888840388880/1588550090698784809"
     },
     "rules": {
-      "status": "awaiting_normal_cron",
-      "channel_id": "1509152289984741426"
+      "status": "source-incomplete",
+      "channel_id": "1509152289984741426",
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB8Q4DZKXF27PSQFCN65PJ1M",
+      "receipt_recorded_at": "2027-01-01T13:30:59.218Z"
     },
     "theme": {
-      "status": "awaiting_normal_cron",
-      "channel_id": "1509152672023052318"
+      "status": "source-incomplete",
+      "channel_id": "1509152672023052318",
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB8Q4DZKXF27PSQFCN65PJ1M",
+      "receipt_recorded_at": "2027-01-01T13:30:59.218Z"
     },
     "submissions": {
       "status": "monitoring"
@@ -68,6 +79,13 @@
   },
   "errors": [
     "Narrow native mobile viewport not independently available; responsive CSS and small visual contact sheet verified.",
-    "Netlify billing restricted; await genuine normal scheduled cron; no direct webhook, manual run or deploy."
-  ]
+    "Netlify billing restricted; await genuine normal scheduled cron; no direct webhook, manual run or deploy.",
+    "13:30 scheduler sent announcement and calendar but reported source-incomplete for rules and theme; investigating exact parser compatibility. No duplicate or forced run."
+  ],
+  "discord_verification": {
+    "verified": 2,
+    "pending": 2,
+    "last_scheduler_request": "01MB8Q4DZKXF27PSQFCN65PJ1M",
+    "last_scheduler_time": "2027-01-01T13:30:59.218Z"
+  }
 }
