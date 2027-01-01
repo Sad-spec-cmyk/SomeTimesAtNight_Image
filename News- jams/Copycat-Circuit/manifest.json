@@ -14,7 +14,7 @@
     "social_icons": 9
   },
   "artwork": {
-    "method": "Revised original hand-authored vector poster and Discord invitation artwork. Clean flat-shaded mascot silhouettes, mirrored circuit emblem, custom typesetting; no generative image generation or AI raster imagery.",
+    "method": "Revised original hand-authored vector poster and Discord invitation composition; flat-shaded mascot silhouettes, mirrored circuit emblem, custom typesetting; exact original owner Discord badge isolated from Jam/TinyDisasterJamDiscord.png, no generative image generation.",
     "cover": "1260x1000",
     "banner": "2304x768",
     "reference_examples": [
@@ -31,7 +31,8 @@
     "comparison_library_id": "libfile_fde3_f-b089652ee7008191a5c65f504de728f8_72a8ce6dd9f0819186fe6e8ad5ee7368",
     "original_pre_revision_commit": "385925aac7b1f861ff833699e250cdfa8b93ea37",
     "revision": "2027-01-01 owner feedback: removed panel-based pixel design, redesigned both artworks with simple illustrated motif and owner reference layout.",
-    "revision_commit": "a8ea6ccbbe66334627fb631fbbc25f7695e887ff"
+    "revision_commit": "a8ea6ccbbe66334627fb631fbbc25f7695e887ff",
+    "owner_badge_reference": "Jam/TinyDisasterJamDiscord.png"
   },
   "verification": {
     "material_commit": "b6ce4e7a98dbf59c371b3ca5bbc42a8e4cf9042f",
@@ -42,7 +43,7 @@
     "date_markers": "Jan1/3/6/8 13:00 UTC = 08:00 AM EST; exact settings.",
     "heading_compatibility": "2027-01-01: 33 section headings normalized for existing jam-details parser; all non-heading HTML identical. Local known production-source candidate returns calendar/rules/theme payloads, required fields <=1024. Native saved same markup excluding final newline; public headings, cover, banner, dates and no overflow verified. Normal scheduler verification pending.",
     "heading_compatibility_commit": "a2af2543eee16fd69bccb255baeb27362de2d068",
-    "artwork_revision": "Both PNG dimensions, SHA-256 and exact Git blob SHA verified; original SVG source preserved. Native cover upload, Jam saved alert, new native OG cover URL, live 2304x768 banner and original Discord invite verified; 33 headings and settings preserved."
+    "artwork_revision": "Both PNG dimensions, SHA-256 and exact Git blob SHA verified; original SVG source preserved. Native cover upload, Jam saved alert, new OG cover URL, invite and 33 headings/settings preserved. Owner's exact reference badge substituted in banner, public refresh verification pending."
   },
   "files": [
     {
@@ -77,9 +78,9 @@
     },
     {
       "name": "discord-banner.png",
-      "bytes": 204837,
-      "sha256": "4e6de4e7d17a7e1d5c602f789f7b72806d6b95061d9b031ca91a58bc05705755",
-      "git_blob_sha": "a9dfad489cbd09d20f2e551e559f19307692add1",
+      "bytes": 299918,
+      "sha256": "f36fa6a90ce744412b951b34a7763bbd55d5db8afb685c95acc0323aa0485ea1",
+      "git_blob_sha": "dcec1404beb68a27510004f3c1f899474d0aef91",
       "dimensions": [
         2304,
         768

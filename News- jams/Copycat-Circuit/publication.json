@@ -17,7 +17,7 @@
     "native_utc_verification": "Native public title markers Jan3 13:00UTC and Jan6 13:00UTC; native persisted voting end Jan8 14:00 Europe/Warsaw, converted Jan8 13UTC, public published schedule Jan8 8AM EST."
   },
   "design": {
-    "discord_banner": "2304×768 revised original hand-authored vector composition (large Discord speech bubble, mirrored cat circuit symbol); native public image confirmed",
+    "discord_banner": "2304×768 original vector composition; exact owner Discord badge from Jam/TinyDisasterJamDiscord.png, mirrored cat circuit symbol",
     "sections": 33,
     "social_icons": 9,
     "faq": 20,
@@ -28,7 +28,7 @@
     "cover_url": "https://img.itch.zone/aW1nLzM1NzQxNjQyLnBuZw==/original/lmp9kn.png",
     "cover_sha256": "0ef9f79c989dc8b72d594b20cfa8ba179f3182b0590d762a2bad8242b0e35bfd",
     "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/Copycat-Circuit/discord-banner.png",
-    "banner_sha256": "4e6de4e7d17a7e1d5c602f789f7b72806d6b95061d9b031ca91a58bc05705755"
+    "banner_sha256": "f36fa6a90ce744412b951b34a7763bbd55d5db8afb685c95acc0323aa0485ea1"
   },
   "voting": {
     "ranked": true,
@@ -106,8 +106,9 @@
     "at": "2027-01-01T22:13:32Z",
     "request": "Owner requested non-AI visual redesign",
     "revision_commit": "a8ea6ccbbe66334627fb631fbbc25f7695e887ff",
-    "method": "Hand-authored SVG paths and typography; no generative image generation",
+    "method": "Hand-authored original SVG paths and typography, exact owner Discord badge reused from Jam/TinyDisasterJamDiscord.png; no generative image generation",
     "verified": "Native cover replacement, Jam saved alert, new OG cover URL, public 2304x768 banner rendered and invite unchanged, all 33 sections preserved, 2 joined, dates and voting settings identical before save.",
-    "discord": "Existing publications unchanged; no duplicate notification sent."
+    "discord": "Existing publications unchanged; no duplicate notification sent.",
+    "banner_refinement": "Owner-provided badge isolated without replacing the original Discord mark; same banner URL and invite."
   }
 }
