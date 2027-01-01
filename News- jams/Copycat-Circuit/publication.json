@@ -87,5 +87,15 @@
     "pending": 2,
     "last_scheduler_request": "01MB8Q4DZKXF27PSQFCN65PJ1M",
     "last_scheduler_time": "2027-01-01T13:30:59.218Z"
+  },
+  "heading_compatibility": {
+    "status": "corrected_saved_verified_live",
+    "source_commit": "a2af2543eee16fd69bccb255baeb27362de2d068",
+    "manifest_revision": "0f0ac2104388ead1bf1253aa1d0cbb62bd8b3c95",
+    "description_sha256": "8ca46cf8d8d7dba9faf654015e68305f2e0e404ef185f14f521b47386aec52cc",
+    "native_saved_sha256": "bcf5c7526e30013bc0bdbbf072bdf8fb30688db1e8d1d0ef97a0423dcd58d4ee",
+    "change": "Only 33 section headings; no body, rule meaning, settings, schedule, styling, artwork or links changed.",
+    "local_parser": "Original returned null rules/theme; corrected returned real rules/theme fields <=1024. No external send.",
+    "verification": "Existing live native jam verified 33 headings, same banner, cover, dates and no horizontal overflow. Await next scheduled invocation."
   }
 }
