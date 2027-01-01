@@ -1,0 +1,73 @@
+{
+  "title": "Copycat Circuit",
+  "url": "https://itch.io/jam/copycat-circuit",
+  "published_at": "2027-01-01T13:02:30Z",
+  "publication_time_basis": "Native Published save initiated 13:02:30.254 UTC, public page verified immediately after; not exact server timestamp.",
+  "scheduled_publication_date": "2027-01-01",
+  "itch_status": "published",
+  "itch_jam_id": 423858,
+  "material_commit_sha": "b6ce4e7a98dbf59c371b3ca5bbc42a8e4cf9042f",
+  "manifest_commit_sha": "438d5a2521215f85a242fe3aeb670628d601d4f6",
+  "schedule": {
+    "start": "2027-01-03T08:00:00-05:00",
+    "submission_deadline": "2027-01-06T08:00:00-05:00",
+    "voting_start": "2027-01-06T08:00:00-05:00",
+    "voting_end": "2027-01-08T08:00:00-05:00",
+    "public_timezone": "America/New_York",
+    "native_utc_verification": "Native public title markers Jan3 13:00UTC and Jan6 13:00UTC; native persisted voting end Jan8 14:00 Europe/Warsaw, converted Jan8 13UTC, public published schedule Jan8 8AM EST."
+  },
+  "design": {
+    "discord_banner": "2304×768 manual pixel sprite design with original owner Discord badge, actual native render",
+    "sections": 33,
+    "social_icons": 9,
+    "faq": 20,
+    "game_ideas": 15,
+    "words": 3483,
+    "css": "Native persisted custom CSS and colors verified after reload; dark ink, amber, parchment and aqua. Native desktop preview no horizontal overflow; narrow native mobile device not independently verified.",
+    "cover": "1260×1000 original cover uploaded; native OG URL",
+    "cover_url": "https://img.itch.zone/aW1nLzM1NjgyNjM2LnBuZw==/original/wJ3x6s.png",
+    "cover_sha256": "3a6c8bd9ad986fdcf6c30177e978e5e3de66633fb4f159b97a11d07e258eeaa1",
+    "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/Copycat-Circuit/discord-banner.png",
+    "banner_sha256": "8c8ba9ba1c8a1c098d659beea35669cdd19c22f03b71d8a32878ecd75007c479"
+  },
+  "voting": {
+    "ranked": true,
+    "voters": "Anyone",
+    "criteria": [
+      "Theme integration",
+      "Originality",
+      "Gameplay",
+      "Presentation",
+      "Audio"
+    ]
+  },
+  "discord": {
+    "announcements": {
+      "status": "awaiting_normal_cron",
+      "channel_id": "1509152126440575046",
+      "role_mentions_requested": 12
+    },
+    "calendar": {
+      "status": "awaiting_normal_cron",
+      "channel_id": "1584962888840388880"
+    },
+    "rules": {
+      "status": "awaiting_normal_cron",
+      "channel_id": "1509152289984741426"
+    },
+    "theme": {
+      "status": "awaiting_normal_cron",
+      "channel_id": "1509152672023052318"
+    },
+    "submissions": {
+      "status": "monitoring"
+    },
+    "winners": {
+      "status": "awaiting_results"
+    }
+  },
+  "errors": [
+    "Narrow native mobile viewport not independently available; responsive CSS and small visual contact sheet verified.",
+    "Netlify billing restricted; await genuine normal scheduled cron; no direct webhook, manual run or deploy."
+  ]
+}
