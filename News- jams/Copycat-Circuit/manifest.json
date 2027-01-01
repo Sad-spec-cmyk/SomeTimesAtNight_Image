@@ -30,7 +30,8 @@
     "previous_comparison": "Seven recent hosted games, actual source prior five banners, real gallery for seven: Sound Has Consequences, The Map Moves First, One Thing Missing, Borrowed Tomorrow, The World Has a Glitch, The Light Blinks Twice, Last Train, No Driver.",
     "comparison_library_id": "libfile_fde3_f-b089652ee7008191a5c65f504de728f8_72a8ce6dd9f0819186fe6e8ad5ee7368",
     "original_pre_revision_commit": "385925aac7b1f861ff833699e250cdfa8b93ea37",
-    "revision": "2027-01-01 owner feedback: removed panel-based pixel design, redesigned both artworks with simple illustrated motif and owner reference layout."
+    "revision": "2027-01-01 owner feedback: removed panel-based pixel design, redesigned both artworks with simple illustrated motif and owner reference layout.",
+    "revision_commit": "a8ea6ccbbe66334627fb631fbbc25f7695e887ff"
   },
   "verification": {
     "material_commit": "b6ce4e7a98dbf59c371b3ca5bbc42a8e4cf9042f",
@@ -41,7 +42,7 @@
     "date_markers": "Jan1/3/6/8 13:00 UTC = 08:00 AM EST; exact settings.",
     "heading_compatibility": "2027-01-01: 33 section headings normalized for existing jam-details parser; all non-heading HTML identical. Local known production-source candidate returns calendar/rules/theme payloads, required fields <=1024. Native saved same markup excluding final newline; public headings, cover, banner, dates and no overflow verified. Normal scheduler verification pending.",
     "heading_compatibility_commit": "a2af2543eee16fd69bccb255baeb27362de2d068",
-    "artwork_revision": "Both PNG dimensions, SHA-256 and exact Git blob SHA verified; original SVG source also preserved in this revision. Native cover upload and public verification pending."
+    "artwork_revision": "Both PNG dimensions, SHA-256 and exact Git blob SHA verified; original SVG source preserved. Native cover upload, Jam saved alert, new native OG cover URL, live 2304x768 banner and original Discord invite verified; 33 headings and settings preserved."
   },
   "files": [
     {
