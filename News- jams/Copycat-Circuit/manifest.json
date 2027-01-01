@@ -36,7 +36,9 @@
     "public_image_links": "Top raw banner link and all nine official icon PNG paths validated, root icon bytes individually fetched and decoded. Live native banner roundtrip after ref update and before itch publication required.",
     "html": "33 sections, 15 ideas, 20 FAQ, 9 social icon links, valid heading hierarchy and safe HTML, unique responsive CSS. Native desktop/mobile preview remains publisher step.",
     "duplicate_guard": "Main entire News- jams folder, native SETSAN dashboard and 16 public hosted-by-setsan jam history checked; proposed public slug returned not found. Only January 1 cycle.",
-    "date_markers": "Jan1/3/6/8 13:00 UTC = 08:00 AM EST; exact settings."
+    "date_markers": "Jan1/3/6/8 13:00 UTC = 08:00 AM EST; exact settings.",
+    "heading_compatibility": "2027-01-01: 33 section headings normalized for existing jam-details parser; all non-heading HTML identical. Local known production-source candidate returns calendar/rules/theme payloads, required fields <=1024. Native saved same markup excluding final newline; public headings, cover, banner, dates and no overflow verified. Normal scheduler verification pending.",
+    "heading_compatibility_commit": "a2af2543eee16fd69bccb255baeb27362de2d068"
   },
   "files": [
     {
@@ -81,9 +83,9 @@
     },
     {
       "name": "description.html",
-      "bytes": 28700,
-      "sha256": "51df2cf55f24953dbbd1a2933fa99032111240a5069fc744f7dbdddf3951bc6e",
-      "git_blob_sha": "a8dbe4df68a4f25ca1dc574849c4cce077122d73"
+      "bytes": 28609,
+      "sha256": "8ca46cf8d8d7dba9faf654015e68305f2e0e404ef185f14f521b47386aec52cc",
+      "git_blob_sha": "f5ebe04d2d08501a949e78a0bf7b4a9fd0279056"
     },
     {
       "name": "cover.png",
