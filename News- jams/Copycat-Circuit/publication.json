@@ -59,16 +59,18 @@
       "url": "https://discord.com/channels/1495470417887101042/1584962888840388880/1588550090698784809"
     },
     "rules": {
-      "status": "source-incomplete",
+      "status": "sent",
       "channel_id": "1509152289984741426",
-      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB8Q4DZKXF27PSQFCN65PJ1M",
-      "receipt_recorded_at": "2027-01-01T13:30:59.218Z"
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB8RVHZY3PB4DK1V4WNFTDVG",
+      "receipt_recorded_at": "2027-01-01T14:01:02.355Z",
+      "url": "https://discord.com/channels/1495470417887101042/1509152289984741426/1588557666332975139"
     },
     "theme": {
-      "status": "source-incomplete",
+      "status": "sent",
       "channel_id": "1509152672023052318",
-      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB8Q4DZKXF27PSQFCN65PJ1M",
-      "receipt_recorded_at": "2027-01-01T13:30:59.218Z"
+      "receipt_source": "Netlify standard jam-announcements-v2 request 01MB8RVHZY3PB4DK1V4WNFTDVG",
+      "receipt_recorded_at": "2027-01-01T14:01:02.355Z",
+      "url": "https://discord.com/channels/1495470417887101042/1509152672023052318/1588557666261667892"
     },
     "submissions": {
       "status": "monitoring"
@@ -79,23 +81,25 @@
   },
   "errors": [
     "Narrow native mobile viewport not independently available; responsive CSS and small visual contact sheet verified.",
-    "Netlify billing restricted; await genuine normal scheduled cron; no direct webhook, manual run or deploy.",
-    "13:30 scheduler sent announcement and calendar but reported source-incomplete for rules and theme; investigating exact parser compatibility. No duplicate or forced run."
+    "Netlify billing restricted; genuine normal cron nevertheless confirmed all four deliveries; no manual run, deployment or direct webhook."
   ],
   "discord_verification": {
-    "verified": 2,
-    "pending": 2,
-    "last_scheduler_request": "01MB8Q4DZKXF27PSQFCN65PJ1M",
-    "last_scheduler_time": "2027-01-01T13:30:59.218Z"
+    "verified": 4,
+    "pending": 0,
+    "last_scheduler_request": "01MB8RVHZY3PB4DK1V4WNFTDVG",
+    "last_scheduler_time": "2027-01-01T14:01:02.355Z",
+    "registry_fresh": true,
+    "calendar_state": "already-sent",
+    "no_duplicates": true
   },
   "heading_compatibility": {
-    "status": "corrected_saved_verified_live",
+    "status": "corrected_and_verified_by_normal_production_scheduler",
     "source_commit": "a2af2543eee16fd69bccb255baeb27362de2d068",
     "manifest_revision": "0f0ac2104388ead1bf1253aa1d0cbb62bd8b3c95",
     "description_sha256": "8ca46cf8d8d7dba9faf654015e68305f2e0e404ef185f14f521b47386aec52cc",
     "native_saved_sha256": "bcf5c7526e30013bc0bdbbf072bdf8fb30688db1e8d1d0ef97a0423dcd58d4ee",
     "change": "Only 33 section headings; no body, rule meaning, settings, schedule, styling, artwork or links changed.",
     "local_parser": "Original returned null rules/theme; corrected returned real rules/theme fields <=1024. No external send.",
-    "verification": "Existing live native jam verified 33 headings, same banner, cover, dates and no horizontal overflow. Await next scheduled invocation."
+    "verification": "Existing live native jam verified 33 headings, same banner, cover, dates and no horizontal overflow. Await next scheduled invocation. Production scheduler confirmed both missing rules and theme sent 14:01:02.355Z; announcements and calendar were already confirmed; no duplicate."
   }
 }
