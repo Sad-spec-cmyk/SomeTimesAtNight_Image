@@ -1,0 +1,99 @@
+{
+  "title": "Copycat Circuit",
+  "slug": "copycat-circuit",
+  "status": "READY",
+  "prepared_at": "2027-01-01T11:52:03.938Z",
+  "scheduled_publication_date": "2027-01-01",
+  "public_timezone": "America/New_York",
+  "language": "en",
+  "description": {
+    "words": 3483,
+    "numbered_sections": 33,
+    "game_ideas": 15,
+    "faq": 20,
+    "social_icons": 9
+  },
+  "artwork": {
+    "method": "Manual original amber and ink arcade print composition; individually hand-drawn pixel-sprite pair, duplicated action diagram, custom typography, hand-traced original Discord badge from owner's OneRoomManyWorlds.png; no generative image generation.",
+    "cover": "1260x1000",
+    "banner": "2304x768",
+    "reference_examples": [
+      "Jam/OneRoomManyWorlds.png",
+      "Jam/TinyDisasterJamDiscord.png",
+      "Jam/Last 3 Minutes Jam.png",
+      "Jam/uni.png"
+    ],
+    "verified_preview_sizes": [
+      "756x600 cover",
+      "1020x340 banner"
+    ],
+    "previous_comparison": "Seven recent hosted games, actual source prior five banners, real gallery for seven: Sound Has Consequences, The Map Moves First, One Thing Missing, Borrowed Tomorrow, The World Has a Glitch, The Light Blinks Twice, Last Train, No Driver.",
+    "comparison_library_id": "libfile_fde3_f-b089652ee7008191a5c65f504de728f8_72a8ce6dd9f0819186fe6e8ad5ee7368"
+  },
+  "verification": {
+    "material_commit": "b6ce4e7a98dbf59c371b3ca5bbc42a8e4cf9042f",
+    "round_trip": "All eight material bytes base64-compared from GitHub exact commit and Git blob SHAs match local values.",
+    "public_image_links": "Top raw banner link and all nine official icon PNG paths validated, root icon bytes individually fetched and decoded. Live native banner roundtrip after ref update and before itch publication required.",
+    "html": "33 sections, 15 ideas, 20 FAQ, 9 social icon links, valid heading hierarchy and safe HTML, unique responsive CSS. Native desktop/mobile preview remains publisher step.",
+    "duplicate_guard": "Main entire News- jams folder, native SETSAN dashboard and 16 public hosted-by-setsan jam history checked; proposed public slug returned not found. Only January 1 cycle.",
+    "date_markers": "Jan1/3/6/8 13:00 UTC = 08:00 AM EST; exact settings."
+  },
+  "files": [
+    {
+      "name": "discord-announcement.txt",
+      "bytes": 905,
+      "sha256": "c5f7456d4fd3f11e1c364249876a15955da02b47e815d3e38ee8bc04b1cc6037",
+      "git_blob_sha": "960a741a46444206de9e4be818a34627781b0ce4"
+    },
+    {
+      "name": "jam-settings.json",
+      "bytes": 2040,
+      "sha256": "bf1038f7684c136dc5371bae7b959dd0d2cb379bc067e426d61855142883b89d",
+      "git_blob_sha": "2aa518c03599846c0482f70f29674a2e3aa9f0d4"
+    },
+    {
+      "name": "theme.json",
+      "bytes": 312,
+      "sha256": "21c98bd7b5b1e7ae7e024b93f6403f1c66c2c237284412f2f419353c360bfa1c",
+      "git_blob_sha": "6e9caa043442d2932a20f789ce1c9a4f93176f1b"
+    },
+    {
+      "name": "jam-info.md",
+      "bytes": 1970,
+      "sha256": "b6b1dfe7094124a8338efc194875e5e5abf7f51ba7c4573a65a5bab0fe32763a",
+      "git_blob_sha": "7e1ce1605d21d8defa6f10afe43e2e163f7cc6bc"
+    },
+    {
+      "name": "style.css",
+      "bytes": 4351,
+      "sha256": "b050dfda8644250c4c492966eb81cb1dcf1b4f85194d6e5240ab47c4f6945c8f",
+      "git_blob_sha": "1e45148dda11a12d15efe1a46f42132a148510fc"
+    },
+    {
+      "name": "discord-banner.png",
+      "bytes": 231098,
+      "sha256": "8c8ba9ba1c8a1c098d659beea35669cdd19c22f03b71d8a32878ecd75007c479",
+      "git_blob_sha": "7f417aaa4e5d695716aebc4e76d88b99b6f273af",
+      "dimensions": [
+        2304,
+        768
+      ]
+    },
+    {
+      "name": "description.html",
+      "bytes": 28700,
+      "sha256": "51df2cf55f24953dbbd1a2933fa99032111240a5069fc744f7dbdddf3951bc6e",
+      "git_blob_sha": "a8dbe4df68a4f25ca1dc574849c4cce077122d73"
+    },
+    {
+      "name": "cover.png",
+      "bytes": 134406,
+      "sha256": "3a6c8bd9ad986fdcf6c30177e978e5e3de66633fb4f159b97a11d07e258eeaa1",
+      "git_blob_sha": "e03e2e9100199ece7e0ed4aa71bb27df56634f9a",
+      "dimensions": [
+        1260,
+        1000
+      ]
+    }
+  ]
+}
