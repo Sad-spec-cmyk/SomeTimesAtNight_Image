@@ -17,18 +17,18 @@
     "native_utc_verification": "Native public title markers Jan3 13:00UTC and Jan6 13:00UTC; native persisted voting end Jan8 14:00 Europe/Warsaw, converted Jan8 13UTC, public published schedule Jan8 8AM EST."
   },
   "design": {
-    "discord_banner": "2304×768 manual pixel sprite design with original owner Discord badge, actual native render",
+    "discord_banner": "2304×768 revised original hand-authored vector composition (large Discord speech bubble, mirrored cat circuit symbol); native public image confirmed",
     "sections": 33,
     "social_icons": 9,
     "faq": 20,
     "game_ideas": 15,
     "words": 3483,
     "css": "Native persisted custom CSS and colors verified after reload; dark ink, amber, parchment and aqua. Native desktop preview no horizontal overflow; narrow native mobile device not independently verified.",
-    "cover": "1260×1000 original cover uploaded; native OG URL",
-    "cover_url": "https://img.itch.zone/aW1nLzM1NjgyNjM2LnBuZw==/original/wJ3x6s.png",
-    "cover_sha256": "3a6c8bd9ad986fdcf6c30177e978e5e3de66633fb4f159b97a11d07e258eeaa1",
+    "cover": "1260×1000 revised original vector poster; uploaded and native og:image verified",
+    "cover_url": "https://img.itch.zone/aW1nLzM1NzQxNjQyLnBuZw==/original/lmp9kn.png",
+    "cover_sha256": "0ef9f79c989dc8b72d594b20cfa8ba179f3182b0590d762a2bad8242b0e35bfd",
     "discord_banner_url": "https://raw.githubusercontent.com/Sad-spec-cmyk/SomeTimesAtNight_Image/main/News-%20jams/Copycat-Circuit/discord-banner.png",
-    "banner_sha256": "8c8ba9ba1c8a1c098d659beea35669cdd19c22f03b71d8a32878ecd75007c479"
+    "banner_sha256": "4e6de4e7d17a7e1d5c602f789f7b72806d6b95061d9b031ca91a58bc05705755"
   },
   "voting": {
     "ranked": true,
@@ -101,5 +101,13 @@
     "change": "Only 33 section headings; no body, rule meaning, settings, schedule, styling, artwork or links changed.",
     "local_parser": "Original returned null rules/theme; corrected returned real rules/theme fields <=1024. No external send.",
     "verification": "Existing live native jam verified 33 headings, same banner, cover, dates and no horizontal overflow. Await next scheduled invocation. Production scheduler confirmed both missing rules and theme sent 14:01:02.355Z; announcements and calendar were already confirmed; no duplicate."
+  },
+  "artwork_revision": {
+    "at": "2027-01-01T22:13:32Z",
+    "request": "Owner requested non-AI visual redesign",
+    "revision_commit": "a8ea6ccbbe66334627fb631fbbc25f7695e887ff",
+    "method": "Hand-authored SVG paths and typography; no generative image generation",
+    "verified": "Native cover replacement, Jam saved alert, new OG cover URL, public 2304x768 banner rendered and invite unchanged, all 33 sections preserved, 2 joined, dates and voting settings identical before save.",
+    "discord": "Existing publications unchanged; no duplicate notification sent."
   }
 }
